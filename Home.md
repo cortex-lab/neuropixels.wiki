@@ -1,0 +1,56 @@
+Welcome to the Neuropixels User Guide wiki
+==========================================
+
+This website is intended as a practical user's guide to the use of Neuropixels Phase3 electrode arrays and the analysis of data they produce.
+
+The information in the IMEC-supplied user manual supersedes anything on this website, so please reference that document first. You must obtain a copy of this manual from the [IMEC svn repository] (contact Tim Harris for a username and password).
+
+The information provided here comes from users of the Neuropixels testers consortium, and should be taken as-is, and at your own risk. No one involved in the creation of this resource is responsible for your experiments working or your probes remaining intact.
+
+Getting Started
+---------------
+
+-   [About Neuropixels] - probe description, terminology
+-   [Equipment List]
+-   [Probe handling/mounting]
+
+Acquiring data
+--------------
+
+-   [Acquisition software]
+-   [Referencing]
+-   [Gain settings]
+-   [Filter settings]
+-   [Impedance testing]
+-   [Synchronization]
+
+Processing data
+---------------
+
+-   [Recommended preprocessing]
+-   [Spike sorting]
+-   [Other analysis methods]
+
+Miscellaneous
+-------------
+
+-   [Probe care]
+-   [Approved solutions list] - which liquids/chemicals your probe can come into contact with
+-   [Identifying tracks in histology]
+
+  [IMEC svn repository]: http://svn.imec.be/reposNeuropix
+  [About Neuropixels]: About_Neuropixels "wikilink"
+  [Equipment List]: Equipment_List "wikilink"
+  [Probe handling/mounting]: Probe_handling/mounting "wikilink"
+  [Acquisition software]: Acquisition_software "wikilink"
+  [Referencing]: Referencing "wikilink"
+  [Gain settings]: Gain_settings "wikilink"
+  [Filter settings]: Filter_settings "wikilink"
+  [Impedance testing]: Impedance_testing "wikilink"
+  [Synchronization]: Synchronization "wikilink"
+  [Recommended preprocessing]: Recommended_preprocessing "wikilink"
+  [Spike sorting]: Spike_sorting "wikilink"
+  [Other analysis methods]: Other_analysis_methods "wikilink"
+  [Probe care]: Probe_care "wikilink"
+  [Approved solutions list]: Approved_solutions_list "wikilink"
+  [Identifying tracks in histology]: Identifying_tracks_in_histology "wikilink"

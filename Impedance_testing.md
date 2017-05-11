@@ -1,0 +1,1 @@
+Impedance testing is a feature built into Option1 Phase3A probes, and may be possible in principle, but is not currently enabled in any software. It will not be a feature of Phase 3B probes. However, see the IMEC user manual for other tests of probe integrity.

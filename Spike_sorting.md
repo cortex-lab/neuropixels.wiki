@@ -1,0 +1,26 @@
+Due to the high channel count and the need to consider information from many adjacent channels in the sorting of each spike, many existing spike sorting algorithms are insufficient or unusable for data produced by Neuropixels probes.
+
+Automatic spike sorting
+-----------------------
+
+Kilosort is an automatic spike sorting algorithm developed for Neuropixels probes that can process the data quickly and accurately. Find the code for Kilosort [here] and a paper about how it works [here][1]. Kilosort outperformed other tested algorithms in an [objective comparison].
+
+Manual revision of automatic results
+------------------------------------
+
+[Phy] is a gui for manually reviewing and modifying the results of the automatic algorithm. The template-gui has been developed for use with results produced by Kilosort.
+
+See [this documentation] for a user-friendly guide to spike sorting Neuropixels data.
+
+Alternatives
+------------
+
+Other software that may work well for Neuropixels data includes [Spyking Circus] and [JRCLUST: Janelia Rocket Clust].
+
+  [here]: http://github.com/cortex-lab/KiloSort
+  [1]: http://biorxiv.org/content/early/2016/06/30/061481.full.pdf+html
+  [objective comparison]: http://phy.cortexlab.net/data/sortingComparison/
+  [Phy]: https://github.com/kwikteam/phy
+  [this documentation]: https://github.com/kwikteam/phy-contrib/blob/master/docs/template-gui.md
+  [Spyking Circus]: http://www.yger.net/software/spyking-circus/
+  [JRCLUST: Janelia Rocket Clust]: http://www.jrclust.org/

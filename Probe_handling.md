@@ -10,7 +10,10 @@ How to break Neuropixels probes
 
 The shank of the probe is obviously the most fragile part. If the probe is dropped or sustains an impact, the shank is likely to break off at its junction with the base. This junction can be reinforced with [MasterSil 912med], though experiments are ambiguous about how much this ultimately helps.
 
-![ Example deflections that are possible. But do not attempt!] If contact is slower, the probe can actually bend substantially before breaking; see image. So when inserting the probe, some bending should not be a concern (though presumably the force at the tip decreases substantially when the probe is bent, so pushing until very bent is unlikely to help much).
+[[images/ShankDeflection.PNG]]
+Example deflections that are possible. But do not attempt!
+
+If contact is slower, the probe can actually bend substantially before breaking; see image. So when inserting the probe, some bending should not be a concern (though presumably the force at the tip decreases substantially when the probe is bent, so pushing until very bent is unlikely to help much).
 
 It's strongly recommended to acquire mechanical dummy probes to become accustomed to the mechanical properties before working with a real probe.
 
@@ -18,4 +21,3 @@ It's strongly recommended to acquire mechanical dummy probes to become accustome
   [here]: http://data.cortexlab.net/phase3Files/p3attach_v4.stl
   [1]: http://data.cortexlab.net/phase3Files/p3_V7.stl
   [MasterSil 912med]: http://www.masterbond.com/tds/mastersil-912med
-  [ Example deflections that are possible. But do not attempt!]: shankDeflection.PNG "fig: Example deflections that are possible. But do not attempt!"

@@ -22,6 +22,7 @@ Site geometry
 Each “row”, consisting of just two sites, has spacing 32µm (center-to-center). Alternate rows are offset by 16µm. Each “column”, of which there are four with 240 sites each, has spacing 40µm. So if the x-coordinates are across the face of the shank, and y-coordinates are up the length of the shank, then coordinates of the sites in order are as follows in µm:
 
 `xcoords =   43    11    59    27    43    11    59    27    43    11    59    27 ...`
+
 `ycoords =    0     0    20    20    40    40    60    60    80    80   100   100 ...`
 
 For all sites, the nearest other sites are in the rows above and below, and are 22.6µm away, center-to-center.

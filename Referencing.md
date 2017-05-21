@@ -3,4 +3,8 @@ The standard recording configuration is to short the external reference with the
 One scheme for shorting reference and ground:
 [[images/RefGnd.png]]
 
+One way to connect to the gnd conveniently is at the headstage, at the gold circle labeled below. If gnd and ext ref have been shorted with soldering as above, then it is not necessary to attach a wire to the probe base at the point of soldering, since this shorted line may be accessed at the headstage. 
+
+[[images/headstageGround.png]]
+
 Internal referencing is available on for selection in software. However, tests using this have been mixed, and this author cannot promise you that there is any particular configuration in which this will work.

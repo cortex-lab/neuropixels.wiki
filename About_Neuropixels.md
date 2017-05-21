@@ -1,7 +1,7 @@
 Basic probe details
 -------------------
 
-![ Phase3 probe package design]
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/probeGraphic.png" width="175">
 
 -   Neuropixels Phase3A probes have 384 recording channels (i.e. can record 384 signals simultaneously), and up to 966 recording sites (depending on the option)
 -   Recording sites are laid out in a checkerboard pattern, see geometry note below.
@@ -17,7 +17,10 @@ There are 384 distinct recording channels, and each channel can potentially rece
 Site geometry
 -------------
 
-![ Phase3 site geometry] The sites are arranged in a checkerboard pattern.
+[[images/siteGeom.png]]
+
+
+The sites are arranged in a checkerboard pattern.
 
 Each “row”, consisting of just two sites, has spacing 32µm (center-to-center). Alternate rows are offset by 16µm. Each “column”, of which there are four with 240 sites each, has spacing 40µm. So if the x-coordinates are across the face of the shank, and y-coordinates are up the length of the shank, then coordinates of the sites in order are as follows in µm:
 
@@ -33,6 +36,8 @@ Site faces are 12 x 12µm. A 5µm “gutter” exists between the edge of the pr
 
 For Option1 probes, the geometry differs slightly; see figure.
 
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/siteLayoutManual.PNG" width="300">
+
 Probe “Options”
 ---------------
 
@@ -41,5 +46,3 @@ There are four probe “Options”. All four have the same on-probe amplificatio
 -   Option1 probes (*no switches, no amps*) have 5mm-long shanks, and have no switches (they can only record from the most distal 384 sites) or on-site buffer amplifiers.
 -   Option2 probes (*no switches, yes amps*) have 5mm-long shanks, and have no switches
 
-  [ Phase3 probe package design]: phase3Cartoon.PNG " Phase3 probe package design"
-  [ Phase3 site geometry]: phase3siteGeometry.PNG "fig: Phase3 site geometry"

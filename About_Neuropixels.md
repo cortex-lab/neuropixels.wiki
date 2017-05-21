@@ -48,7 +48,7 @@ There are four probe “Options”. All four have the same on-probe amplificatio
 -   Option3 probes (*yes switches, no amps*) have 10mm-long shanks with 960 total sites accessible via switches; they do not have on-site buffer amplifiers.
 -   Option4 probes (*yes switches, yes amps*) have 10mm-long shanks with 966 total sites accessible via switches; they have on-site buffer amplifiers. Option4 probes can only record 276 channels at a time.
 
-In practical terms, the probes with buffer amps (2 & 4) have slightly higher RMS noise levels in saline (~10-12µV RMS compared to 6-9) but may have superior rejection of certain types of noise. However, so far we have been unable to document any situation in which the buffer amps actually do reject artifacts better. Switched probes (3 & 4) do not seem to have any deficits relative to the un-switched, unless the shorter shank of the unswitched probes is more suitable for your experimental situation.
+In practical terms, the probes with buffer amps (2 & 4) have slightly higher RMS noise levels in saline (~10-12µV RMS compared to 6-9) but may have superior rejection of certain types of noise. However, so far we have been unable to document any situation in which the buffer amps actually do reject artifacts better. Probes with buffer amps also have significantly larger light artifacts. Switched probes (3 & 4) do not seem to have any deficits relative to the un-switched, unless the shorter shank of the unswitched probes is more suitable for your experimental situation.
 
 Neuropixels project “Phases”
 ----------------------------

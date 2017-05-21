@@ -7,8 +7,6 @@ The information in the IMEC-supplied user manual supersedes anything on this web
 
 The information provided here comes from users of the Neuropixels testers consortium, and should be taken as-is, and at your own risk. No one involved in the creation of this resource is responsible for your experiments working or your probes remaining intact.
 
-Thanks to Josh Siegle, who contributed some graphics and text to this resource.
-
 Getting Started
 ---------------
 
@@ -39,6 +37,9 @@ Miscellaneous
 -   [Probe care]
 -   [Approved solutions list] - which liquids/chemicals your probe can come into contact with
 -   [Identifying tracks in histology]
+
+Thanks to Josh Siegle, who contributed some graphics and text to this resource.
+
 
   [IMEC svn repository]: http://svn.imec.be/reposNeuropix
   [About Neuropixels]: About_Neuropixels "wikilink"

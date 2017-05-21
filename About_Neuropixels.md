@@ -45,4 +45,17 @@ There are four probe “Options”. All four have the same on-probe amplificatio
 
 -   Option1 probes (*no switches, no amps*) have 5mm-long shanks, and have no switches (they can only record from the most distal 384 sites) or on-site buffer amplifiers.
 -   Option2 probes (*no switches, yes amps*) have 5mm-long shanks, and have no switches
+-   Option3 probes (*yes switches, no amps*) have 10mm-long shanks with 960 total sites accessible via switches; they do not have on-site buffer amplifiers.
+-   Option4 probes (*yes switches, yes amps*) have 10mm-long shanks with 966 total sites accessible via switches; they have on-site buffer amplifiers. Option4 probes can only record 276 channels at a time.
 
+In practical terms, the probes with buffer amps (2 & 4) have slightly higher RMS noise levels in saline (~10-12µV RMS compared to 6-9) but may have superior rejection of certain types of noise. However, so far we have been unable to document any situation in which the buffer amps actually do reject artifacts better. Switched probes (3 & 4) do not seem to have any deficits relative to the un-switched, unless the shorter shank of the unswitched probes is more suitable for your experimental situation.
+
+Neuropixels project “Phases”
+----------------------------
+
+The most current version of the probes, and the ones that are shipping in 2016 and 2017, are known as Phase3, specifically Phase3A. Phase2, now out of production, had only 128 channels and no on-probe amplification. Phase2 also came in four Options, same as Phase3A. Phase3B, now under development, will ship starting in early 2018. It will be largely similar to Phase3A, but with some refinements. Phase3B will only come in Option3. In this wiki, “Neuropixels probe” and “Phase3” both refer to Phase3A probes unless otherwise specified.
+
+Other terminology
+-----------------
+
+-   “array” or “bank” - for probes with switches, this can refer to a group of 384 recording sites which each have unique recording lines.

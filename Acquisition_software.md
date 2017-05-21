@@ -7,6 +7,7 @@ Both of these have been thoroughly tested and are in active use in various labs.
 
 SpikeGLX
 --------
+SpikeGLX was developed by Bill Karsh at Janelia Research Campus. Use the "SpikeGLX_NISIM.exe" version if you do not also have a national instruments acquisition board attached to the Neuropixels acquisition computer. 
 
 Open Ephys
 ----------
@@ -19,10 +20,6 @@ If you know C++ (or are willing to learn), there are many opportunities to contr
 
 For instructions on how to configure Open Ephys for use with the Neuropixels probes, check out [this page on the Open Ephys wiki].
 
-FAQ
----
-
--   Does either software have the option for displaying acquired data as something besides raw traces?
 
   [SpikeGLX]: http://billkarsh.github.io/SpikeGLX/
   [Open-Ephys (neuropix branch)]: https://github.com/open-ephys-GUI-binaries/open-ephys/tree/neuropix

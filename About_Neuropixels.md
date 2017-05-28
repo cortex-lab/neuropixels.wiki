@@ -8,6 +8,7 @@ Basic probe details
 -   10 sites per group of 384 are reserved for selection as internal reference sites and cannot be used for recording
 -   Recording sites have ~200k-ohm impedances
 -   Shanks are 70µm wide and 20µm thick (for Option1, shank is 50µm wide)
+-   Probe weighs 0.3g, headstage weighs 1.1g. 
 
 How switching works
 -------------------

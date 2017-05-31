@@ -13,6 +13,7 @@ Getting Started
 -   [About Neuropixels] - probe description, terminology
 -   [Equipment List]
 -   [Probe handling/mounting]
+-   [Chronic implants]
 
 Acquiring data
 --------------

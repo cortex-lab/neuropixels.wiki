@@ -1,0 +1,1 @@
+Neuropixels probes can be implanted chronically and carried easily by rats or mice. 

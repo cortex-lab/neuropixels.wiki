@@ -1,1 +1,3 @@
 Neuropixels probes can be implanted chronically and carried easily by rats or mice. 
+
+On a mouse, an entire implant with steel headplate, acrylic, probe, and 3D-printed enclosure weighed less than 3 grams. The probe was implanted without a microdrive according to the method of [Okun et al. 2016](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0151180). The stl file for the 3D-printed enclosure can be found [here](http://data.cortexlab.net/phase3Files/probeCover400um_v2.stl). More details and images to come later, but questions about this can be posted to the issues page. 

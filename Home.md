@@ -58,3 +58,4 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
   [Probe care]: Probe_care "wikilink"
   [Approved solutions list]: Approved_solutions_list "wikilink"
   [Identifying tracks in histology]: Identifying_tracks_in_histology "wikilink"
+  [Chronic implants]: Chronic_implants "wikilink"

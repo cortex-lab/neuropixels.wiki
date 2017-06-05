@@ -7,6 +7,8 @@ The information in the IMEC-supplied user manual supersedes anything on this web
 
 The information provided here comes from users of the Neuropixels testers consortium, and should be taken as-is, and at your own risk. No one involved in the creation of this resource is responsible for your experiments working or your probes remaining intact.
 
+Have a question that isn't answered here? Post an issue [here](https://github.com/cortex-lab/neuropixels/issues) and I'll try to respond. 
+
 Getting Started
 ---------------
 

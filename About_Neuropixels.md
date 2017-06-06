@@ -5,7 +5,7 @@ Basic probe details
 
 -   Neuropixels Phase3A probes have 384 recording channels (i.e. can record 384 signals simultaneously), and up to 966 recording sites (depending on the option)
 -   Recording sites are laid out in a checkerboard pattern, see geometry note below.
--   10 sites per group of 384 are reserved for selection as internal reference sites and cannot be used for recording
+-   10 sites per group of 384 are reserved for selection as internal reference sites and cannot be used for recording (whether they are used for referencing or not)
 -   Recording sites have ~200k-ohm impedances
 -   Shanks are 70µm wide and 20µm thick (for Option1, shank is 50µm wide)
 -   Probe weighs 0.3g, headstage weighs 1.1g. 

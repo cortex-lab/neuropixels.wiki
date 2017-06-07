@@ -7,3 +7,5 @@ To record data from a Neuropixels Phase3 probe, you will need:
 -   Acquisition computer
     -   Required: gigabit ethernet port, SSD hard drive (not the same drive the OS is on)
     -   Recommended: good GPU
+
+Note that Phase 3B probes (to be sold in 2018) will have a different set of required equipment; stay tuned for more. 

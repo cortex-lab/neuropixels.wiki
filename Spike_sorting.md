@@ -5,6 +5,8 @@ Automatic spike sorting
 
 Kilosort is an automatic spike sorting algorithm developed for Neuropixels probes that can process the data quickly and accurately. Find the code for Kilosort [here] and a paper about how it works [here][1]. Kilosort outperformed other tested algorithms in an [objective comparison].
 
+A channel map file for using Neuropixels data with Kilosort (if the data were recorded with SpikeGLX, at least) can be found [here](https://github.com/cortex-lab/neuropixels/blob/master/neuropixPhase3_kilosortChanMap.mat) in this repository. 
+
 Manual revision of automatic results
 ------------------------------------
 

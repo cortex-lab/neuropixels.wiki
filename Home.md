@@ -26,6 +26,7 @@ Acquiring data
 -   [Filter settings]
 -   [Impedance testing]
 -   [Synchronization]
+-   [Multiple probes on one computer]
 
 Processing data
 ---------------
@@ -61,3 +62,4 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
   [Approved solutions list]: Approved_solutions_list "wikilink"
   [Identifying tracks in histology]: Identifying_tracks_in_histology "wikilink"
   [Chronic implants]: Chronic_implants "wikilink"
+  [Multiple probes on one computer]: Multiprobe_acquisition "wikilink"

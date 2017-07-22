@@ -19,7 +19,7 @@ The edge router will be doing IP address translation. So it needs to be in betwe
 # Configuring edge router
 
 1) Follow included instructions for connecting to it and bringing up the configuration GUI
-2) Configure the edge router with the following settings. In the settings below where you see 10.2.X.123 or 10.2.X.1 you should replace X with an index, e.g. use 1 for the first extra probe you will record on the computer, but you can use 2 or 3 or any number
+2) Configure the edge router with the following settings. Note, rather than setting all of these things yourself, you can try instead to upload the configuration file located [here](https://github.com/cortex-lab/neuropixels/wiki/files/edgeos_ubnt_20110719.tar.gz) (to use this config file: connect to router, click System at the bottom, and find "restore config"). In the settings below where you see 10.2.X.123 or 10.2.X.1 you should replace X with an index, e.g. use 1 for the first extra probe you will record on the computer, but you can use 2 or 3 or any number
 
 - Click NAT on the left
   - add Source NAT rule:

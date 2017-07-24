@@ -28,13 +28,13 @@ The edge router will be doing IP address translation. So it needs to be in betwe
 
   - add Destination NAT rule:
     - description "computer to fpga"; outbound interface "eth0"; translation - address: "10.2.0.1"; all protocols; dest address = "10.2.X.1"
-    - description "computer to fpga"; outbound interface "eth1"; translation - address: "10.2.X.123"; all protocols; dest address = "10.2.0.123"
+    - description "fpga to computer"; outbound interface "eth1"; translation - address: "10.2.X.123"; all protocols; dest address = "10.2.0.123"
 
 - Go back to Dashboard
   - in eth1 row, click actions->config
     - manually define IP address(es) add both 10.2.0.123/24 and 10.2.0.254/24
   - in eth0 row, click actions->config
-    - manually define IP address(es) add both 10.2.X.123/24 and 10.2.X.254/24
+    - manually define IP address(es) add both 10.2.X.1/24 and 10.2.X.254/24
 - after clicking save here, you will get disconnected. 
   - Change the windows network adapter IPv4 address to 10.2.X.123. 
   - Now you can connect again to your edgerouter by going to https://10.2.X.254/

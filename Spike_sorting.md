@@ -23,6 +23,6 @@ Other software that may work well for Neuropixels data includes [Spyking Circus]
   [1]: http://biorxiv.org/content/early/2016/06/30/061481.full.pdf+html
   [objective comparison]: http://phy.cortexlab.net/data/sortingComparison/
   [Phy]: https://github.com/kwikteam/phy
-  [this documentation]: https://github.com/kwikteam/phy-contrib/blob/master/docs/template-gui.md
+  [this documentation]: http://phy-contrib.readthedocs.io/en/latest/template-gui/
   [Spyking Circus]: http://www.yger.net/software/spyking-circus/
   [JRCLUST: Janelia Rocket Clust]: http://www.jrclust.org/

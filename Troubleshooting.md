@@ -1,3 +1,6 @@
 * I have a problem with the "EEPROM", what do I do? 
     * The EEPROM is a small piece of memory that stores the probe's serial number and gain calibration values. Some users have had problems with this becoming damaged. In that case, you may get an error message about the EEPROM (in spikeglx) and/or the serial number that you see from the probe may not match the true serial number (if you are not using an Option 4 probe, it may also show as Option 4). However, all is not lost as the gain calibration values for your probe can be downloaded from the IMEC website and applied externally. Contact Tim Harris for access to the IMEC website, and see spikeglx documentation for how to use these downloaded gain calibration values. 
         * Note! You can also get an error about EEPROM in the case of a loose connection, so first try reconnecting the probe and restarting the system. 
+
+* I have some multiple-of-12 channels that have no signal, and show constant voltage offsets with zero noise.
+   * This is likely due to a problem with the amplifier, multiplexer, or ADC inside the probe. Each 12 electrode sites are amplified, multiplexed (12:1), and then digitized by one ADC.

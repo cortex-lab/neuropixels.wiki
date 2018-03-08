@@ -9,6 +9,13 @@ The information provided here comes from users of the Neuropixels testers consor
 
 Have a question that isn't answered here? Post an issue [here](https://github.com/cortex-lab/neuropixels/issues) and someone in the community may respond, or consider joining the [Neuropixels Slack channel](https://join.slack.com/t/neuropixelsgroup/shared_invite/enQtMzExMzEyMjg1MDE1LTdmZjc1NGRmZGE2ZjgyNDU2OWNkNmZjOThlZWI5YTgyNjk3ZDU5ZmFhZjQ2ZjQzYzhmMWY5ZjdkZDI5NGNhMjQ). 
 
+Training Courses
+----------------
+- 2017 May - [UCL Neuropixels Course 2017](http://www.ucl.ac.uk/neuropixels/courses/2017-course)
+- 2017 July - [FENS Cajal "Interacting With Neural Circuits"](http://www.fens.org/Training/CAJAL-programme/Past-Training-Courses/CAJAL-Courses-2017/Interacting-with-neural-circuits/)
+- 2018 April - [UCL Neuropixels Course 2018](http://www.ucl.ac.uk/neuropixels/courses/2018-course)
+- 2018 October - [FENS Cajal "Linking Neural Circuits and Behavior"](http://www.fens.org/Training/CAJAL-programme/CAJAL-courses-2018/LNCB-2018/)
+
 Getting Started
 ---------------
 

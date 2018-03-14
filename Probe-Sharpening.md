@@ -12,4 +12,5 @@ recommended sharpener: [EG-401](http://www.tritechresearch.com/EG-400.html)
 6. After making contact with the surface, advance the micropositioner another roughly 500 microns.  The silicon probe shank will bend, providing force to advance the tip as material is removed.
 7. Observe the tip during the grinding process, stopping once the front edge is sharp.  The speed of the grinding will slow as additional material is removed and the cross sectional area of the polished surface increases. The whole process should take between 5-10 minutes and is relatively insensitive to precise timing.
 
+
 ## Method 2: With a modified CD drive

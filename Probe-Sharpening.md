@@ -15,6 +15,7 @@ recommended sharpener: [EG-401](http://www.tritechresearch.com/EG-400.html)
 
 ## Method 2: With a modified CD drive
 
-[Example hard drive mod](http://www.instructables.com/id/Sander-grinder-from-an-old-hard-disk/)
+[Example hard drive modification](http://www.instructables.com/id/Sander-grinder-from-an-old-hard-disk/)
 
-Polishing disks: Krell Tech, Part No: PF00.XW-P-4 Final Polish film, PSA, 4 inch self-adhesive pad [Link](https://krelltech.com/products/polishing-film-rubber-pads)
+Abrasive polishing disks: Krell Tech, Part No: PF00.XW-P-4 Final Polish film, PSA, 4 inch self-adhesive pad [Link](https://krelltech.com/products/polishing-film-rubber-pads)
+

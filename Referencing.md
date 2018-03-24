@@ -7,4 +7,4 @@ One way to connect to the gnd conveniently is at the headstage, at the gold circ
 
 [[images/headstageGround.png]]
 
-Internal referencing is available on for selection in software. However, tests using this have been mixed, and this author cannot promise you that there is any particular configuration in which this will work. Whether you are using internal or external referencing, the sites designated for internal referencing will not be recordable (they will appear to produce data but it is junk). 
+Internal referencing is available for selection in software. However, tests using this have been mixed, and this author cannot promise you that there is any particular configuration in which this will work. Whether you are using internal or external referencing, the sites designated for internal referencing will not be recordable (they will appear to produce data but it is junk). 

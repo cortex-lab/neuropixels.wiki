@@ -13,7 +13,7 @@ recommended sharpener: [EG-401](http://www.tritechresearch.com/EG-400.html)
 7. Observe the tip during the grinding process, stopping once the front edge is sharp.  The speed of the grinding will slow as additional material is removed and the cross sectional area of the polished surface increases. The whole process should take between 5-10 minutes and is relatively insensitive to precise timing.
 
 
-## Method 2: With a modified CD drive
+## Method 2: With a modified hard drive
 
 [Example hard drive modification](http://www.instructables.com/id/Hard-Disk-Sander/)
 

@@ -129,6 +129,8 @@ trialGroups = ones(size(eventTimes));
 psthViewer(sp.st, sp.clu, eventTimes, window, trialGroups);
 ```
 
+This gives a figure like below, and you can browse through all the neurons with the left/right arrow keys.
+
 <img src="https://github.com/cortex-lab/neuropixels/wiki/images/psthViewer.png" width="750">
 
 You can also compute the PSTH for spikes at all depths on the probe (in this case, independent of which neuron they came from). 
@@ -151,5 +153,28 @@ plotPSTHbyDepth(timeBins, depthBins, allP, eventName, psthType);
 
 
 ## Loading raw waveforms (or spike-triggered LFP, e.g.)
+
+To get the true waveforms of the spikes (not just kilosort's template shapes), use the getWaveForms function:
+
+```matlab
+gwfparams.dataDir = myKsDir;    % KiloSort/Phy output folder
+apD = dir(fullfile(myKsDir, '*ap*.bin')); % AP band file from spikeGLX specifically
+gwfparams.fileName = apD(1).name;         % .dat file containing the raw 
+gwfparams.dataType = 'int16';            % Data type of .dat file (this should be BP filtered)
+gwfparams.nCh = 385;                      % Number of channels that were streamed to disk in .dat file
+gwfparams.wfWin = [-40 41];              % Number of samples before and after spiketime to include in waveform
+gwfparams.nWf = 2000;                    % Number of waveforms per unit to pull out
+gwfparams.spikeTimes = ceil(sp.st(sp.clu==155)*30000); % Vector of cluster spike times (in samples) same length as .spikeClusters
+gwfparams.spikeClusters = sp.clu(sp.clu==155);
+
+wf = getWaveForms(gwfparams);
+
+figure; 
+imagesc(squeeze(wf.waveFormsMean))
+set(gca, 'YDir', 'normal'); xlabel('time (samples)'); ylabel('channel number'); 
+colormap(colormap_BlueWhiteRed); caxis([-1 1]*max(abs(caxis()))/2); box off;
+```
+
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/exampleWaveform.png" width="750">
 
   [spikes repository]: https://github.com/cortex-lab/spikes/

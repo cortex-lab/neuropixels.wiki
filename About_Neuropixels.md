@@ -5,9 +5,10 @@ Basic probe details
 
 -   Neuropixels Phase3A probes have 384 recording channels (i.e. can record 384 signals simultaneously), and up to 966 recording sites (depending on the option)
 -   Recording sites are laid out in a checkerboard pattern, see geometry note below.
--   10 sites per group of 384 are reserved for selection as internal reference sites and cannot be used for recording
+-   10 sites per group of 384 are reserved for selection as internal reference sites and cannot be used for recording (whether they are used for referencing or not)
 -   Recording sites have ~200k-ohm impedances
 -   Shanks are 70µm wide and 20µm thick (for Option1, shank is 50µm wide)
+-   Probe weighs 0.3g, headstage weighs 1.1g. 
 
 How switching works
 -------------------
@@ -53,7 +54,7 @@ In practical terms, the probes with buffer amps (2 & 4) have slightly higher RMS
 Neuropixels project “Phases”
 ----------------------------
 
-The most current version of the probes, and the ones that are shipping in 2016 and 2017, are known as Phase3, specifically Phase3A. Phase2, now out of production, had only 128 channels and no on-probe amplification. Phase2 also came in four Options, same as Phase3A. Phase3B, now under development, will ship starting in early 2018. It will be largely similar to Phase3A, but with some refinements. Phase3B will only come in Option3. In this wiki, “Neuropixels probe” and “Phase3” both refer to Phase3A probes unless otherwise specified.
+The most current version of the probes, and the ones that are shipping in 2016 and 2017, are known as Phase3, specifically Phase3A. Phase2, now out of production, had only 128 channels and no on-probe amplification. Phase2 also came in four Options, same as Phase3A. Phase3B, now under development, will ship starting in mid 2018. It will be largely similar to Phase3A, but with some refinements. Phase3B will only come in Option3, and the required equipment (e.g. headstages, cables, basestations) will differ. In this wiki, “Neuropixels probe” and “Phase3” both refer to Phase3A probes unless otherwise specified.
 
 Other terminology
 -----------------

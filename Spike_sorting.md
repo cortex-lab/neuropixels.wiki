@@ -5,6 +5,8 @@ Automatic spike sorting
 
 Kilosort is an automatic spike sorting algorithm developed for Neuropixels probes that can process the data quickly and accurately. Find the code for Kilosort [here] and a paper about how it works [here][1]. Kilosort outperformed other tested algorithms in an [objective comparison].
 
+A channel map file for using Neuropixels data with Kilosort (if the data were recorded with SpikeGLX, at least) can be found [here](https://github.com/cortex-lab/neuropixels/blob/master/neuropixPhase3_kilosortChanMap.mat) in this repository. 
+
 Manual revision of automatic results
 ------------------------------------
 
@@ -21,6 +23,6 @@ Other software that may work well for Neuropixels data includes [Spyking Circus]
   [1]: http://biorxiv.org/content/early/2016/06/30/061481.full.pdf+html
   [objective comparison]: http://phy.cortexlab.net/data/sortingComparison/
   [Phy]: https://github.com/kwikteam/phy
-  [this documentation]: https://github.com/kwikteam/phy-contrib/blob/master/docs/template-gui.md
+  [this documentation]: http://phy-contrib.readthedocs.io/en/latest/template-gui/
   [Spyking Circus]: http://www.yger.net/software/spyking-circus/
   [JRCLUST: Janelia Rocket Clust]: http://www.jrclust.org/

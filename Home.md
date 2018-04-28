@@ -3,9 +3,18 @@ Welcome to the Neuropixels User Guide wiki
 
 This website is intended as a practical user's guide to the use of Neuropixels Phase3 electrode arrays and the analysis of data they produce.
 
-The information in the IMEC-supplied user manual supersedes anything on this website, so please reference that document first. You must obtain a copy of this manual from the [IMEC svn repository] (contact Tim Harris for a username and password).
+The information in the IMEC-supplied user manual supersedes anything on this website, so please reference that document first. Please request that manual from Tim Harris if you have probes but haven't received it. 
 
 The information provided here comes from users of the Neuropixels testers consortium, and should be taken as-is, and at your own risk. No one involved in the creation of this resource is responsible for your experiments working or your probes remaining intact.
+
+Have a question that isn't answered here? Post an issue [here](https://github.com/cortex-lab/neuropixels/issues) and someone in the community may respond, or consider joining the [Neuropixels Slack channel](https://join.slack.com/t/neuropixelsgroup/shared_invite/enQtMzExMzEyMjg1MDE1LTdmZjc1NGRmZGE2ZjgyNDU2OWNkNmZjOThlZWI5YTgyNjk3ZDU5ZmFhZjQ2ZjQzYzhmMWY5ZjdkZDI5NGNhMjQ). 
+
+Training Courses
+----------------
+- 2017 May - [UCL Neuropixels Course 2017](http://www.ucl.ac.uk/neuropixels/courses/2017-course)
+- 2017 July - [FENS Cajal "Interacting With Neural Circuits"](http://www.fens.org/Training/CAJAL-programme/Past-Training-Courses/CAJAL-Courses-2017/Interacting-with-neural-circuits/)
+- 2018 April - [UCL Neuropixels Course 2018](http://www.ucl.ac.uk/neuropixels/courses/2018-course)
+- 2018 October - [FENS Cajal "Linking Neural Circuits and Behavior"](http://www.fens.org/Training/CAJAL-programme/CAJAL-courses-2018/LNCB-2018/)
 
 Getting Started
 ---------------
@@ -13,6 +22,7 @@ Getting Started
 -   [About Neuropixels] - probe description, terminology
 -   [Equipment List]
 -   [Probe handling/mounting]
+-   [Chronic implants]
 
 Acquiring data
 --------------
@@ -23,13 +33,15 @@ Acquiring data
 -   [Filter settings]
 -   [Impedance testing]
 -   [Synchronization]
+-   [Multiple probes on one computer]
+-   [Troubleshooting]
 
 Processing data
 ---------------
 
 -   [Recommended preprocessing]
 -   [Spike sorting]
--   [Other analysis methods]
+-   [Other analysis methods], and tutorial for getting started with Neuropixels Phase3 data in matlab
 
 Miscellaneous
 -------------
@@ -37,6 +49,9 @@ Miscellaneous
 -   [Probe care]
 -   [Approved solutions list] - which liquids/chemicals your probe can come into contact with
 -   [Identifying tracks in histology]
+
+Thanks to Josh Siegle, who contributed some graphics and text to this resource.
+
 
   [IMEC svn repository]: http://svn.imec.be/reposNeuropix
   [About Neuropixels]: About_Neuropixels "wikilink"
@@ -54,3 +69,6 @@ Miscellaneous
   [Probe care]: Probe_care "wikilink"
   [Approved solutions list]: Approved_solutions_list "wikilink"
   [Identifying tracks in histology]: Identifying_tracks_in_histology "wikilink"
+  [Chronic implants]: Chronic_implants "wikilink"
+  [Multiple probes on one computer]: Multiprobe_acquisition "wikilink"
+  [Troubleshooting]: Troubleshooting "wikilink"

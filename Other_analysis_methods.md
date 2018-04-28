@@ -131,6 +131,24 @@ psthViewer(sp.st, sp.clu, eventTimes, window, trialGroups);
 
 <img src="https://github.com/cortex-lab/neuropixels/wiki/images/psthViewer.png" width="750">
 
+You can also compute the PSTH for spikes at all depths on the probe (in this case, independent of which neuron they came from). 
+
+```matlab
+depthBinSize = 80; % in units of the channel coordinates, in this case µm
+timeBinSize = 0.01; % seconds
+bslWin = [-0.2 -0.05]; % window in which to compute "baseline" rates for normalization
+psthType = 'norm'; % show the normalized version
+eventName = 'stimulus onset'; % for figure labeling
+
+[timeBins, depthBins, allP, normVals] = psthByDepth(spikeTimes, spikeDepths, ...
+    depthBinSize, timeBinSize, eventTimes, window, bslWin);
+
+figure;
+plotPSTHbyDepth(timeBins, depthBins, allP, eventName, psthType);
+```
+
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/psthByDepth.png" width="750">
+
 
 ## Loading raw waveforms (or spike-triggered LFP, e.g.)
 

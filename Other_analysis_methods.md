@@ -175,6 +175,6 @@ set(gca, 'YDir', 'normal'); xlabel('time (samples)'); ylabel('channel number');
 colormap(colormap_BlueWhiteRed); caxis([-1 1]*max(abs(caxis()))/2); box off;
 ```
 
-<img src="https://github.com/cortex-lab/neuropixels/wiki/images/exampleWaveform.png" width="750">
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/exampleWaveform.png" width="400">
 
   [spikes repository]: https://github.com/cortex-lab/spikes/

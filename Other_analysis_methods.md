@@ -154,7 +154,7 @@ plotPSTHbyDepth(timeBins, depthBins, allP, eventName, psthType);
 
 ## Loading raw waveforms (or spike-triggered LFP, e.g.)
 
-To get the true waveforms of the spikes (not just kilosort's template shapes), use the getWaveForms function:
+To get the true waveforms of the spikes (not just kilosort's template shapes), use the getWaveForms function. This function can also be used to load clips of any raw binary file at specified times (such as for computing a spike-triggered LFP). 
 
 ```matlab
 gwfparams.dataDir = myKsDir;    % KiloSort/Phy output folder

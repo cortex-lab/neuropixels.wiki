@@ -41,7 +41,7 @@ Processing data
 
 -   [Recommended preprocessing]
 -   [Spike sorting]
--   [Other analysis methods]
+-   [Other analysis methods], and tutorial for getting started with Neuropixels Phase3 data in matlab
 
 Miscellaneous
 -------------

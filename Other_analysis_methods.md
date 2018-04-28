@@ -34,7 +34,7 @@ To observe whether there was drift in your recording, a useful type of plot is t
 [spikeTimes, spikeAmps, spikeDepths, spikeSites] = ksDriftmap(myKsDir);
 figure; plotDriftmap(spikeTimes, spikeAmps, spikeDepths);
 ```
-<img src="https://github.com/cortex-lab/neuropixels/wiki/images/driftmap.png" width="500">
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/driftmap.png" width="750">
 
 Note that the channel map file used here has channel 1 at y-position=0, and since channel 1 is the site nearest the tip of the probe, this plot goes from the tip of the probe at the bottom to the most superficial part at the top. 
 
@@ -50,7 +50,7 @@ recordingDur = sp.st(end);
 [pdfs, cdfs] = computeWFampsOverDepth(spikeAmps, spikeDepths, ampBins, depthBins, recordingDur);
 plotWFampCDFs(pdfs, cdfs, ampBins, depthBins);
 ```
-<img src="https://github.com/cortex-lab/neuropixels/wiki/images/wfCDF.png" width="500">
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/wfCDF.png" width="750">
 
 ## Basic LFP characterization
 
@@ -79,7 +79,7 @@ freqBands = {[1.5 4], [4 10], [10 30], [30 80], [80 200]};
 plotLFPpower(F, allPowerEst, dispRange, marginalChans, freqBands);
 ```
 
-<img src="https://github.com/cortex-lab/neuropixels/wiki/images/lfpSpectra.png" width="500">
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/lfpSpectra.png" width="750">
 
 ## Computing some useful properties of the spikes and templates
 
@@ -113,9 +113,24 @@ To synchronize the event times recorded here with those recorded on another syst
 correctedSpikeTimes = applyCorrection(spikeTimesProbe2, b);
 ```
 
-
-
 ## Looking at PSTHs aligned to some event
+
+If you now have a vector of relevant event times, called eventTimes (but not the cell array as above, just a vector):
+
+```matlab
+window = [-0.3 1]; % look at spike times from 0.3 sec before each event to 1 sec after
+
+% if your events come in different types, like different orientations of a
+% visual stimulus, then you can provide those values as "trial groups",
+% which will be used to construct a tuning curve. Here we just give a
+% vector of all ones. 
+trialGroups = ones(size(eventTimes)); 
+
+psthViewer(sp.st, sp.clu, eventTimes, window, trialGroups);
+```
+
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/psthViewer.png" width="750">
+
 
 ## Loading raw waveforms (or spike-triggered LFP, e.g.)
 

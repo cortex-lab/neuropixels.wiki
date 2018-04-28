@@ -1,4 +1,6 @@
 # Tutorial
+The goal of this tutorial is to introduce basic aspects of working with neuropixels data and to point to some useful existing code, to help you get started quickly. 
+
 This brief tutorial specifically covers Neuropixels Phase3A data in Matlab, and in some cases specifically for files recorded with SpikeGLX and/or processed with Kilosort. But it will hopefully be useful also as a guide for other situations.
 
 The code here is also contained in the exampleScript.m file of the [spikes repository]. You will also need the [npy-matlab](https://github.com/kwikteam/npy-matlab) repository to load kilosort/phy files. 
@@ -35,6 +37,20 @@ figure; plotDriftmap(spikeTimes, spikeAmps, spikeDepths);
 Note that the channel map file used here has channel 1 at y-position=0, and since channel 1 is the site nearest the tip of the probe, this plot goes from the tip of the probe at the bottom to the most superficial part at the top. 
 
 ## Quantification of spiking amplitudes
+
+To see where on the probe spikes of different amplitudes were recorded, we can plot a colormap of the distribution of spikes across depth and amplitude. 
+
+```
+depthBins = 0:40:3840;
+ampBins = 0:30:min(max(spikeAmps),800);
+recordingDur = sp.st(end);
+
+[pdfs, cdfs] = computeWFampsOverDepth(spikeAmps, spikeDepths, ampBins, depthBins, recordingDur);
+plotWFampCDFs(pdfs, cdfs, ampBins, depthBins);
+```
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/wfCDF.png" width="500">
+
+
 
 ## Basic LFP characterization
 

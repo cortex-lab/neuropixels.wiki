@@ -1,4 +1,19 @@
 # Tutorial
+
+## Contents
+   * [Loading kilosort/phy data easily](#loading-kilosortphy-data-easily)
+   * [Analyzing Drift](#analyzing-drift)
+   * [Quantification of spiking amplitudes](#quantification-of-spiking-amplitudes)
+   * [Basic LFP characterization](#basic-lfp-characterization)
+   * [Computing some useful properties of the spikes and templates](#computing-some-useful-properties-of-the-spikes-and-templates)
+   * [Loading synchronization data](#loading-synchronization-data)
+   * [Looking at PSTHs aligned to some event](#looking-at-psths-aligned-to-some-event)
+   * [Loading raw waveforms (or spike-triggered LFP, e.g.)](#loading-raw-waveforms-or-spike-triggered-lfp-eg)
+
+
+***
+
+
 The goal of this tutorial is to introduce basic aspects of working with neuropixels data and to point to some useful existing code, to help you get started quickly. 
 
 This brief tutorial specifically covers Neuropixels Phase3A data in Matlab, and in some cases specifically for files recorded with SpikeGLX and/or processed with Kilosort. But it will hopefully be useful also as a guide for other situations.

@@ -1,11 +1,25 @@
 # Tutorial
 This brief tutorial specifically covers Neuropixels Phase3A data in Matlab, and in some cases specifically for files recorded with SpikeGLX and/or processed with Kilosort. But it will hopefully be useful also as a guide for other situations.
 
-The code here is also contained in the exampleScript.m file of the [spikes repository]. 
-
-## Data preprocessing
+The code here is also contained in the exampleScript.m file of the [spikes repository]. You will also need the [npy-matlab](https://github.com/kwikteam/npy-matlab) repository to load kilosort/phy files. 
 
 ## Loading kilosort/phy data easily
+
+Kilosort output files can be loaded directly:
+
+`spikeTimes = readNPY('spike_times.npy');`
+
+But more convenient will be to load many of the relevant files quickly with one command:
+
+```
+myKsDir = 'C:\...\data\myKilosortOutputDirectory';
+sp = loadKSdir(myKsDir)
+```
+
+sp.st are spike times in seconds, and sp.clu are cluster identities.
+
+Spikes from clusters labeled "noise" have already been omitted.
+
 
 ## Analyzing Drift
 Because the Neuropixels probes sample densely of a long continuous span, movement of the brain relative to the electrode can be well detected and quantified. Methods to correct for it are under development. 

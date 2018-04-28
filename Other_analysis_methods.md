@@ -30,8 +30,9 @@ To observe whether there was drift in your recording, a useful type of plot is t
 [spikeTimes, spikeAmps, spikeDepths, spikeSites] = ksDriftmap(myKsDir);
 figure; plotDriftmap(spikeTimes, spikeAmps, spikeDepths);
 ```
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/driftmap.png" width="500">
 
-
+Note that the channel map file used here has channel 1 at y-position=0, and since channel 1 is the site nearest the tip of the probe, this plot goes from the tip of the probe at the bottom to the most superficial part at the top. 
 
 ## Quantification of spiking amplitudes
 

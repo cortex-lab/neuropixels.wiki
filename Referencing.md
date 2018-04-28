@@ -1,5 +1,7 @@
 The standard recording configuration is to short the external reference with the ground, and connect these to a saline bath (or agar) above the craniotomy for acute implants, or connect them to a skull screw for chronic implants.
 
+**_Important: when soldering on the probe, it is critical to take care not to heat the probe too much. For this reason, it is recommended to use a non-standard method for the soldering suggested below: take a drop of solder on the tip of the iron and then touch it to the spot on the probe._**
+
 One scheme for shorting reference and ground:
 [[images/RefGnd.png]]
 

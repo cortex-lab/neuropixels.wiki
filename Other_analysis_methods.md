@@ -37,9 +37,9 @@ myKsDir = 'C:\...\data\myKilosortOutputDirectory';
 sp = loadKSdir(myKsDir)
 ```
 
-sp.st are spike times in seconds, and sp.clu are cluster identities.
+`sp.st` are spike times in seconds, and `sp.clu` are cluster identities. 
 
-Spikes from clusters labeled "noise" have already been omitted.
+`sp.cgs` are the "cluster groups", i.e. the labels that you gave to the clusters during manual sorting in phy (1=MUA, 2=Good, 3=Unsorted). Spikes from clusters labeled "noise" have already been omitted. `sp.cids` tells you which cluster corresponds to each entry of `sp.cgs`, e.g. `sp.cgs(sp.cids==943)` will give you the cluster group for cluster 943.
 
 
 ## Analyzing Drift

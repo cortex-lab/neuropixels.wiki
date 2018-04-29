@@ -14,11 +14,13 @@
 ***
 
 
-The goal of this tutorial is to introduce basic aspects of working with neuropixels data and to point to some useful existing code, to help you get started quickly. I hope that you can find the particular figures produced here useful, but also look at how they are implemented if you want to make something similar yourself.
+The goal of this tutorial is to introduce basic aspects of working with neuropixels data and to point to some useful existing code, to help you get started quickly. I hope that you can find the particular figures produced here useful, but also that you can look at how they are implemented if you want to make something similar yourself.
 
 This brief tutorial specifically covers Neuropixels Phase3A data in Matlab, and in some cases specifically for files recorded with SpikeGLX and/or processed with Kilosort. But it will hopefully be useful also as a guide for other situations.
 
 The code here is also contained in the exampleScript.m file of the [spikes repository]. You will also need the [npy-matlab](https://github.com/kwikteam/npy-matlab) repository to load kilosort/phy files. 
+
+For questions, and especially if you find that any of these functions are missing dependencies, please email me - nick[dot]steinmetz[at]gmail. Thanks to Andy Peters, Mush Okun, Carl Schoonover, and Andrew Fink for contributions to the shared code that I've highlighted here! Further contributions are always welcome. 
 
 ## Loading kilosort/phy data easily
 

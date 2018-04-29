@@ -1,4 +1,4 @@
-# Tutorial
+# Data Analysis: Getting Started Tutorial
 
 ## Contents
    * [Loading kilosort/phy data easily](#loading-kilosortphy-data-easily)

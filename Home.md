@@ -34,7 +34,7 @@ Acquiring data
 -   [Impedance testing]
 -   [Synchronization]
 -   [Multiple probes on one computer]
--   [Light artifacts (optogenetics, widefield imaging, etc)
+-   [Light artifacts (optogenetics, widefield imaging, etc)]
 -   [Troubleshooting]
 
 Processing data

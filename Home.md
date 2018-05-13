@@ -73,3 +73,4 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
   [Chronic implants]: Chronic_implants "wikilink"
   [Multiple probes on one computer]: Multiprobe_acquisition "wikilink"
   [Troubleshooting]: Troubleshooting "wikilink"
+  [Light artifacts]: Light_artifacts "wikilink"

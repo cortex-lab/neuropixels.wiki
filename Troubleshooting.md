@@ -1,3 +1,5 @@
+Note: see also the issues page in this github repository, or visit the slack channel, if your question is not answered below. 
+
 * I get some error when trying to connect to the probe. E.g. it cannot be detected, or gives an error on startup. 
     * Basic steps to try first: 
         1. Close the software completely, power down FPGA, wait 10 sec, power on FPGA, open software, try again. 

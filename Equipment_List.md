@@ -1,3 +1,5 @@
+
+## Phase3A probes [[which version do I have? ](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)]
 To record data from a Neuropixels Phase3A probe, you will need:
 
 -   Headstage (IMEC-supplied)
@@ -8,4 +10,6 @@ To record data from a Neuropixels Phase3A probe, you will need:
     -   Required: gigabit ethernet port 
     -   Recommended: good GPU, SSD hard drive (not the same drive the OS is on)
 
-Note that Phase 3B probes (to be sold in 2018) will have a different set of required equipment; stay tuned for more. 
+## Phase3B probes [[which version do I have? ](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)]
+
+Phase 3B probes (to be sold in 2018) can use the FPGA above but with a different headstage/cable/basestation; or they can be used with IMEC's PXIe-based system. See neuropixels.org for more. 

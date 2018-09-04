@@ -8,6 +8,11 @@ The two versions of the Neuropixels probes in use are called "Phase3A" and "Phas
 
 If you bought your probes from neuropixels.org, then they are Phase3B. If you received them via limited distribution from the funders of the project (i.e. from Wellcome, HHMI, Gatsby, AIBS) then they are probably Phase3A but could be Phase3B. The easiest way to tell is to look at the probes, as they have a notably different physical appearance. 
 
+### Phase 3A:
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/Phase3A.png" width="400">
+
+### Phase 3B:
+<img src="https://github.com/cortex-lab/neuropixels/wiki/images/Phase3B.png" width="400">
 
 
 

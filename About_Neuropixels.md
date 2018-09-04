@@ -1,4 +1,4 @@
-Basic probe details
+Basic probe details (for Phase3A - [which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB))
 -------------------
 
 <img src="https://github.com/cortex-lab/neuropixels/wiki/images/probeGraphic.png" width="175">
@@ -10,12 +10,12 @@ Basic probe details
 -   Shanks are 70µm wide and 20µm thick (for Option1, shank is 50µm wide)
 -   Probe weighs 0.3g, headstage weighs 1.1g. 
 
-How switching works
+How switching works (for Phase3A and Phase3B)
 -------------------
 
 There are 384 distinct recording channels, and each channel can potentially receive data from one of several physical recording sites on the shank. Each group of 384 sites (or 276 for Option4, see below) connects to the 384 recording channels in order. This means that site 1, site 385, and site 769 share the same recording channel, likewise for 2, 386 and 770, etc. So using the switches, you can choose to record from any one of the two or three sites that share a recording channel. In practice, while various complicated selections are possible, two configurations are convenient and sensible for most applications: 1) Any continuous block of 384 channels may be selected (e.g. 1 to 384, 100 to 483, etc); 2) A double-length, half-density array can be created by selecting odd sites in the range 1-384 and even sites in the range 385-768. This array then spans 7.68mm continuously.
 
-Site geometry
+Site geometry (for Phase3A - [which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB))
 -------------
 
 [[images/siteGeom.png]]
@@ -39,7 +39,7 @@ For Option1 probes, the geometry differs slightly; see figure.
 
 <img src="https://github.com/cortex-lab/neuropixels/wiki/images/siteLayoutManual.PNG" width="300">
 
-Probe “Options”
+Probe “Options” (for Phase3A - [which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB))
 ---------------
 
 There are four probe “Options”. All four have the same on-probe amplification and digitization, and can all be used interchangeably with the same headstages and recording equipment.
@@ -50,11 +50,6 @@ There are four probe “Options”. All four have the same on-probe amplificatio
 -   Option4 probes (*yes switches, yes amps*) have 10mm-long shanks with 966 total sites accessible via switches; they have on-site buffer amplifiers. Option4 probes can only record 276 channels at a time.
 
 In practical terms, the probes with buffer amps (2 & 4) have slightly higher RMS noise levels in saline (~10-12µV RMS compared to 6-9) but may have superior rejection of certain types of noise. However, so far we have been unable to document any situation in which the buffer amps actually do reject artifacts better. Probes with buffer amps also have significantly larger light artifacts. Switched probes (3 & 4) do not seem to have any deficits relative to the un-switched, unless the shorter shank of the unswitched probes is more suitable for your experimental situation.
-
-Neuropixels project “Phases”
-----------------------------
-
-The most current version of the probes, and the ones that are shipping in 2016 and 2017, are known as Phase3, specifically Phase3A. Phase2, now out of production, had only 128 channels and no on-probe amplification. Phase2 also came in four Options, same as Phase3A. Phase3B, now under development, will ship starting in mid 2018. It will be largely similar to Phase3A, but with some refinements. Phase3B will only come in Option3, and the required equipment (e.g. headstages, cables, basestations) will differ. In this wiki, “Neuropixels probe” and “Phase3” both refer to Phase3A probes unless otherwise specified.
 
 Other terminology
 -----------------

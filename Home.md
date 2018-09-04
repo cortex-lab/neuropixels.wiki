@@ -19,6 +19,7 @@ Training Courses
 Getting Started
 ---------------
 
+-   [Phase3A vs Phase3B] - which probe do I have? 
 -   [About Neuropixels] - probe description, terminology
 -   [Equipment List]
 -   [Probe handling/mounting]
@@ -55,6 +56,7 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
 
 
   [IMEC svn repository]: http://svn.imec.be/reposNeuropix
+  [Phase3A vs Phase3B]: Phase3_AB "wikilink"
   [About Neuropixels]: About_Neuropixels "wikilink"
   [Equipment List]: Equipment_List "wikilink"
   [Probe handling/mounting]: Probe_handling/mounting "wikilink"

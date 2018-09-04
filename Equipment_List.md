@@ -1,4 +1,4 @@
-To record data from a Neuropixels Phase3 probe, you will need:
+To record data from a Neuropixels Phase3A probe, you will need:
 
 -   Headstage (IMEC-supplied)
 -   Cable (IMEC-supplied)

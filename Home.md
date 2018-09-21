@@ -21,7 +21,7 @@ Getting Started
 
 -   [Phase3A vs Phase3B] - which probe do I have? 
 -   [About Neuropixels] - probe description, terminology
--   [Equipment List]
+-   [Equipment List] and example setup
 -   [Probe handling/mounting]
 -   [Chronic implants]
 

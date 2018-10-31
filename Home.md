@@ -1,6 +1,8 @@
 Welcome to the Neuropixels User Guide wiki
 ==========================================
 
+### Neuropixels 1.0 now publicly available! Visit [neuropixels.org](https://www.neuropixels.org/) for more. ###
+
 This website is intended as a practical user's guide to the use of Neuropixels Phase3 electrode arrays and the analysis of data they produce.
 
 The information in the IMEC-supplied user manual supersedes anything on this website, so please reference that document first. Please request that manual from Tim Harris if you have probes but haven't received it. 

@@ -2,7 +2,7 @@
 
 ## Two versions of Neuropixels
 
-The two versions of the Neuropixels probes in use are called "Phase3A" and "Phase3B". Phase3A are the older of the two, and were the version described in the publication (Jun et al., Nature, 2017). Phase3B are a newer version, on sale at neuropixels.org. 
+The two versions of the Neuropixels probes in use are called "Phase3A" and "Phase3B". Phase3A are the older of the two, and were the version described in the publication (Jun et al., Nature, 2017). Phase3B are a newer version, also called "Neuropixels 1.0", on sale at neuropixels.org. 
 
 ## Which version do I have? 
 

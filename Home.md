@@ -13,12 +13,11 @@ Have a question that isn't answered here? Post an issue [here](https://github.co
 
 Training Courses
 ----------------
-- 2019 April - [UCL Neuropixels Course 2019](http://www.ucl.ac.uk/neuropixels/courses/2019-course)
-- 2018 October - [FENS Cajal "Linking Neural Circuits and Behavior"](http://www.fens.org/Training/CAJAL-programme/CAJAL-courses-2018/LNCB-2018/)
-- 2018 April - [UCL Neuropixels Course 2018](http://www.ucl.ac.uk/neuropixels/courses/2018-course)
-- 2017 July - [FENS Cajal "Interacting With Neural Circuits"](http://www.fens.org/Training/CAJAL-programme/Past-Training-Courses/CAJAL-Courses-2017/Interacting-with-neural-circuits/)
-- 2017 May - [UCL Neuropixels Course 2017](http://www.ucl.ac.uk/neuropixels/courses/2017-course)
-
+- **2019 April - [UCL Neuropixels Course 2019](http://www.ucl.ac.uk/neuropixels/courses/2019-course)**
+- _2018 October - [FENS Cajal "Linking Neural Circuits and Behavior"](http://www.fens.org/Training/CAJAL-programme/CAJAL-courses-2018/LNCB-2018/)_
+- _2018 April - [UCL Neuropixels Course 2018](http://www.ucl.ac.uk/neuropixels/courses/2018-course)_
+- _2017 July - [FENS Cajal "Interacting With Neural Circuits"](http://www.fens.org/Training/CAJAL-programme/Past-Training-Courses/CAJAL-Courses-2017/Interacting-with-neural-circuits/)_
+- _2017 May - [UCL Neuropixels Course 2017](http://www.ucl.ac.uk/neuropixels/courses/2017-course)_
 
 
 Getting Started

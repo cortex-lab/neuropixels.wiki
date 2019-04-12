@@ -1,3 +1,7 @@
+Removing probes from the box and techniques for holding
+--------------------------------------------------
+See video [here](https://vimeo.com/315542037).
+
 How to mount a probe to a manipulator or stereotax
 --------------------------------------------------
 

@@ -1,6 +1,6 @@
 The standard recording configuration is to short the external reference with the ground, and connect these to a saline bath (or agar) above the craniotomy for acute implants, or connect them to a skull screw for chronic implants.
 
-The soldering notes below are primarily for Phase3A probes ([which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)); for Phase3B, solder sites on the 'wings' of the flex cable can be used instead.
+The soldering notes below are primarily for Phase3A probes ([which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)); for Phase3B, solder sites on the 'wings' of the flex cable can be used instead. For an approach with Phase3B, see [this video](https://vimeo.com/315542037).
 
 **_Important: when soldering on the probe, it is critical to take care not to heat the probe too much. For this reason, it is recommended to use a non-standard method for the soldering suggested below: take a drop of solder on the tip of the iron and then touch it to the spot on the probe._**
 

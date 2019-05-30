@@ -20,7 +20,7 @@ The edge router will be doing IP address translation. So it needs to be in betwe
 
 # Configuring edge router
 
-1) Follow included instructions for connecting to it and bringing up the configuration GUI
+1) Follow included instructions for connecting to it and bringing up the configuration GUI. If your browser has problems connecting to/finding the edge router, try this [app](https://chrome.google.com/webstore/detail/ubiquiti-device-discovery/hmpigflbjeapnknladcfphgkemopofig?hl=en).
 2) Configure the edge router with the following settings. Note, rather than setting all of these things yourself, you can try instead to upload the configuration file located [here](https://github.com/cortex-lab/neuropixels/wiki/files/edgeos_ubnt_20110719.tar.gz) (to use this config file: connect to router, click System at the bottom, and find "restore config"). In the settings below where you see 10.2.X.123 or 10.2.X.1 you should replace X with an index, e.g. use 1 for the first extra probe you will record on the computer, but you can use 2 or 3 or any number
 
 - Click NAT on the left
@@ -29,14 +29,14 @@ The edge router will be doing IP address translation. So it needs to be in betwe
     - description "fpga to computer"; outbound interface "eth0"; translation - specify address and/or port - address: "10.2.X.1"; all protocols; src address = "10.2.0.1"
 
   - add Destination NAT rule:
-    - description "computer to fpga"; outbound interface "eth0"; translation - address: "10.2.0.1"; all protocols; dest address = "10.2.X.1"
-    - description "fpga to computer"; outbound interface "eth1"; translation - address: "10.2.X.123"; all protocols; dest address = "10.2.0.123"
+    - description "computer to fpga"; inbound interface "eth0"; translation - address: "10.2.0.1"; all protocols; dest address = "10.2.X.1"
+    - description "fpga to computer"; inbound interface "eth1"; translation - address: "10.2.X.123"; all protocols; dest address = "10.2.0.123"
 
 - Go back to Dashboard
   - in eth1 row, click actions->config
-    - manually define IP address(es) add both 10.2.0.123/24 and 10.2.0.254/24
+    - manually define IP address(es): add both 10.2.0.123/24 and 10.2.0.254/24
   - in eth0 row, click actions->config
-    - manually define IP address(es) add both 10.2.X.1/24 and 10.2.X.254/24
+    - manually define IP address(es): first delete any present addresses, then add both 10.2.X.1/24 and 10.2.X.254/24
 - after clicking save here, you will get disconnected. 
   - Change the windows network adapter IPv4 address to 10.2.X.123. 
   - Now you can connect again to your edgerouter by going to https://10.2.X.254/

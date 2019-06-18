@@ -15,8 +15,8 @@ Training Courses
 ----------------
 - **2019 July - [FENS Cajal "Interacting With Neural Circuits"](https://www.fens.org/Training/CAJAL-programme/CAJAL-courses-2019/INC-2019/)**
 - **2019 June - [Neuropixels Workshop at the Allen Institute for Brain Science](https://alleninstitute.org/what-we-do/brain-science/events-training/neuropixels-workshop/)**
-- **2019 May - [Paris Neuro](http://parisneuro.ovh/)**
-- **2019 April - [UCL Neuropixels Course 2019](http://www.ucl.ac.uk/neuropixels/courses/2019-course)**
+- _2019 May - [Paris Neuro](http://parisneuro.ovh/)_
+- _2019 April - [UCL Neuropixels Course 2019](http://www.ucl.ac.uk/neuropixels/courses/2019-course)_
 - _2018 October - [FENS Cajal "Linking Neural Circuits and Behavior"](http://www.fens.org/Training/CAJAL-programme/CAJAL-courses-2018/LNCB-2018/)_
 - _2018 May - [Paris Neuro](http://parisneuro.ovh/)_
 - _2018 April - [UCL Neuropixels Course 2018](http://www.ucl.ac.uk/neuropixels/courses/2018-course)_

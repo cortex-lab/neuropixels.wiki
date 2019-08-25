@@ -1,1 +1,5 @@
 Tracks are not necessarily easy to observe in simple nissl- or DAPI-stained slices. Therefore, labeling with DiI, a fluorescent dye, is recommended. Dip the probe in DiI, let it dry, and repeat. If it is inconvenient to dip the whole probe, the dye can also be applied by using a micropipette, holding a drop on the end of it and running the drop over the stationary probe several times. Usually you will be able to see the probe take a pink color when the light catches it at the right angle, after the DiI has been successfully applied.
+
+Normal [DiI](https://www.thermofisher.com/order/catalog/product/V22885?SID=srch-srp-V22885) or other colors (e.g. DiO, DiD) can be used for normal histology. If tissue clearing will be used, a [modified version of DiI](https://www.thermofisher.com/order/catalog/product/V22888) can be used instead. 
+
+To align histological slices to a reference atlas, one open source and publicly available software designed for this purpose is [SHARP-Track](https://github.com/cortex-lab/allenCCF). See [the bioRxiv paper](https://www.biorxiv.org/content/early/2018/10/19/447995) for more details.

@@ -9,7 +9,7 @@ The edge dimension can be sharpened using procedures described below, which can 
 
 It is evident from unpublished tests (by this author, Nick Steinmetz, and others), as well as from logic, that a probe sharpened in this way can more easily enter the brain, e.g. by puncturing dura. If you have difficulty inserting the probe into the brain in your preparation, sharpening can be a way to achieve this. 
 
-More speculatively, we infer that a sharp probe will pull/tear the brain tissue less after entering. Moreover, tissue compression, as when pushing on the surface of the dura before the probe passes through it, may negatively impact recording quality - so we additionally infer that near-surface recording quality (e.g. in cortex) may be improved by compression-less insertions achieved with sharpening. So far as I know these observations have not been quantified (let me know if I'm wrong). 
+More speculatively, we infer that a sharp probe will pull/tear the brain tissue less after entering, and will instead do a better job sweeping neurons and processes out of the way, much like a ["cowcatcher"](https://en.wiktionary.org/wiki/cowcatcher). Moreover, tissue compression, as when pushing on the surface of the dura before the probe passes through it, may negatively impact recording quality - so we additionally infer that recording quality (especially near the surface of the brain, e.g. in cortex) may be improved by compressionless insertions achieved with sharpening. So far as I know these observations have not been quantified (let me know if I'm wrong). 
 
 ## How to sharpen? 
 

@@ -31,6 +31,6 @@ Two protocols have been developed:
 
 &ast; _n.b. this is for the exact parts list in the protocol - likely much cheaper with similar alternative parts, e.g. a manual manipulator instead of the Sutter MP-285. I bet you could do it for ~$2000 or less._ 
 
-^ _an estimate: hard drive repurposing procedure not described_
+^ _an estimate: the hard drive "re-purposing" procedure is not described_
 
 † _The probe broken at UW with this method was the motivation for developing a different approach that did not involve grind speeds so high that the probe "flutters"._

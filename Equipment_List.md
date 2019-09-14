@@ -14,7 +14,7 @@ To record data from a Neuropixels Phase3A probe, you will need:
 
 Phase 3B probes (on sale now) require different cables and headstages than Phase3A, and are used with a new PXIe-based system. See neuropixels.org for more. A limited number of FPGA-based recording systems for P3B were developed for testing but these are not generally available.
 
-## An example rig
+## An example rig (old FPGA-based system)
 
 <img src="https://github.com/cortex-lab/neuropixels/wiki/images/basicSetup.png" width="600">
 

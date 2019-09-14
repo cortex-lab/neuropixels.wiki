@@ -15,9 +15,22 @@ More speculatively, we infer that a sharp probe will pull/tear the brain tissue 
 
 Two protocols have been developed:
 
-1. Using a re-purposed hard drive, from Wade Sun, Bill Karsh, and Tim Harris at Janelia Research Campus. Protocol [here](https://github.com/billkarsh/SpikeGLX/blob/gh-pages/Help/NPix_sharpening.docx), and video walking though it [here](https://vimeo.com/359133527). 
+1. [Using a re-purposed hard drive](https://github.com/billkarsh/SpikeGLX/blob/gh-pages/Help/NPix_sharpening.docx), from Wade Sun, Bill Karsh, and Tim Harris at Janelia Research Campus. A video walking though the protocol can be found [here](https://vimeo.com/359133527). 
 
-2. Using a Narishige micropipette grinder, from Adam Davis and Nick Steinmetz at the University of Washington (and inspired by Eric Trautmann). Protocol [here](https://docs.google.com/document/d/1BlD5PRcGTrKnSh8HY1Veuo3ih5IPUeo18qPebrpH9PI/edit). 
+2. [Using a Narishige micropipette grinder](https://docs.google.com/document/d/1BlD5PRcGTrKnSh8HY1Veuo3ih5IPUeo18qPebrpH9PI/edit), from Adam Davis and Nick Steinmetz at the University of Washington (following the basic approach developed by Eric Trautmann). 
 
 ## A comparison of methods
 
+|              |                     |               |
+|--------------|---------------------|---------------|
+|  | Hard-drive method | Micropipette grinder method |
+| Cost| ~$14000 &ast; | ~$3500     |
+| Setup time | ~2 hours ^                | ~0.5 hours   |
+| Sharpening time | ~5 sec on the drive | ~15 minutes on the grinder  |
+| Success rate | "100% out of hundreds" - WS, Janelia. 1/2 at UW †  | 6/6 at UW  |
+
+&ast; _n.b. this is for the exact parts list in the protocol - likely much cheaper with similar alternative parts, e.g. a manual manipulator instead of the Sutter MP-285. I bet you could do it for ~$2000 or less._ 
+
+^ _an estimate: hard drive repurposing procedure not described_
+
+† _The probe broken at UW with this method was the motivation for developing a different approach that did not involve grind speeds so high that the probe "flutters"._

@@ -5,7 +5,7 @@ Out of the box, Neuropixels are sharp in the dimension you see when looking at t
 
 However, they are not sharp in the dimension that you see when looking at the edge, and in this dimension have a square-shaped tip that is the thickness of the probe (~25 µm). The probe tip out of the box is therefore a line of length ~25 µm and width ~1 µm. 
 
-The edge dimension can be sharpened using procedures described below, which can result in the probe tip being a point ~1 µm in size. 
+The edge dimension can be sharpened using procedures described below, which can result in the probe tip being a point ~1 µm in size. See photos in the protocols linked for more idea of what this looks like. 
 
 It is evident from unpublished tests (by this author, Nick Steinmetz, and others), as well as from logic, that a probe sharpened in this way can more easily enter the brain, e.g. by puncturing dura. If you have difficulty inserting the probe into the brain in your preparation, sharpening can be a way to achieve this. 
 

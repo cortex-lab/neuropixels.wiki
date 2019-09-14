@@ -33,6 +33,7 @@ Getting Started
 -   [Equipment List] and example setup
 -   [Probe handling/mounting]
 -   [Chronic implants]
+-   [Probe sharpening] 
 
 Acquiring data
 --------------
@@ -85,3 +86,4 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
   [Multiple probes on one computer]: Multiprobe_acquisition "wikilink"
   [Troubleshooting]: Troubleshooting "wikilink"
   [Light artifacts]: Light_artifacts "wikilink"
+  [Probe sharpening]: Sharpening "wikilink"

@@ -27,7 +27,7 @@ Two protocols have been developed:
 | Cost| ~$2000 &ast; | ~$3500     |
 | Setup time | ~2 hours ^                | ~0.5 hours   |
 | Sharpening time | ~5 sec on the drive | ~15 minutes on the grinder  |
-| Success rate | "100% out of hundreds" - WS, Janelia. 1/2 at UW †  | 6/6 at UW  |
+| Success rate | "100% out of hundreds" at Janelia. 1/2 at UW †  | 6/6 at UW  |
 
 &ast; _n.b. the exact parts list in the protocol actually costs ~$14000. Here I am just betting that you could do it for much cheaper with similar alternative parts, e.g. a manual manipulator instead of the Sutter MP-285, and somewhat less expensive optics._ 
 

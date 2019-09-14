@@ -17,7 +17,7 @@ Two protocols have been developed:
 
 1. [Using a re-purposed hard drive](https://github.com/billkarsh/SpikeGLX/blob/gh-pages/Help/NPix_sharpening.docx), from Wade Sun, Bill Karsh, and Tim Harris at Janelia Research Campus. A video walking though the protocol can be found [here](https://vimeo.com/359133527). 
 
-2. [Using a Narishige micropipette grinder](https://docs.google.com/document/d/1BlD5PRcGTrKnSh8HY1Veuo3ih5IPUeo18qPebrpH9PI/edit), from Adam Davis and Nick Steinmetz at the University of Washington (following the basic approach developed by Eric Trautmann). 
+2. [Using a Narishige micropipette grinder](https://docs.google.com/document/d/1BlD5PRcGTrKnSh8HY1Veuo3ih5IPUeo18qPebrpH9PI/edit), from Adam Davis and Nick Steinmetz at the University of Washington (following the approach developed by Eric Trautmann). 
 
 ## A comparison of methods
 
@@ -33,4 +33,4 @@ Two protocols have been developed:
 
 ^ _an estimate: the hard drive "re-purposing" procedure is not described_
 
-† _The probe broken at UW with this method was the motivation for developing a different approach that did not involve grind speeds so high that the probe "flutters"._
+† _The probe broken at UW with this method was the motivation for developing a different approach that did not involve grind speeds so high that the probe "flutters" and vibrates rapidly._

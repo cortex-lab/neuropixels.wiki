@@ -29,7 +29,7 @@ Two protocols have been developed:
 | Sharpening time | ~5 sec on the drive | ~15 minutes on the grinder  |
 | Success rate | "100% out of hundreds" at Janelia. 1/2 at UW †  | 6/6 at UW  |
 
-&ast; _n.b. the exact parts list in the protocol actually costs ~$14000. Here I am just betting that you could do it for much cheaper with similar alternative parts, e.g. a manual manipulator instead of the Sutter MP-285, and somewhat less expensive optics._ 
+&ast; _n.b. the exact parts list in the hard-drive method protocol actually costs ~$14000. Here I am just betting that you could do it for much cheaper with similar alternative parts, e.g. a manual manipulator instead of the Sutter MP-285, and somewhat less expensive optics._ 
 
 ^ _an estimate: the hard drive "re-purposing" procedure is not described_
 

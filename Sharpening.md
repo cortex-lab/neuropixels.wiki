@@ -13,4 +13,11 @@ More speculatively, we infer that a sharp probe will pull/tear the brain tissue 
 
 ## How to sharpen? 
 
+Two protocols have been developed:
+
+1. Using a re-purposed hard drive, from Wade Sun, Bill Karsh, and Tim Harris at Janelia Research Campus. Protocol [here](https://github.com/billkarsh/SpikeGLX/blob/gh-pages/Help/NPix_sharpening.docx), and video walking though it [here](https://vimeo.com/359133527). 
+
+2. Using a Narishige micropipette grinder, from Adam Davis and Nick Steinmetz at the University of Washington (and inspired by Eric Trautmann). Protocol [here](https://docs.google.com/document/d/1BlD5PRcGTrKnSh8HY1Veuo3ih5IPUeo18qPebrpH9PI/edit). 
+
 ## A comparison of methods
+

@@ -31,6 +31,6 @@ Two protocols have been developed:
 
 &ast; _n.b. the exact parts list in the hard-drive method protocol actually costs ~$14000. Here I am just betting that you could do it for much cheaper with similar alternative parts, e.g. a manual manipulator instead of the Sutter MP-285, and somewhat less expensive optics._ 
 
-^ _an estimate: the hard drive "re-purposing" procedure is not described_
+^ _an estimate: the hard drive "re-purposing" procedure is not described. It will also be longer if you're trying to figure out cheaper substitute parts relative to what is given in the protocol._
 
 † _The probe broken at UW with this method was the motivation for developing a different approach that did not involve grind speeds so high that the probe "flutters" and vibrates rapidly._

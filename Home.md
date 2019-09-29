@@ -9,7 +9,7 @@ The information in the IMEC-supplied user manual supersedes anything on this web
 
 The information provided here comes from users of the Neuropixels testers consortium, and should be taken as-is, and at your own risk. No one involved in the creation of this resource is responsible for your experiments working or your probes remaining intact.
 
-Have a question that isn't answered here? Post an issue [here](https://github.com/cortex-lab/neuropixels/issues) and someone in the community may respond, or consider joining the [Neuropixels Slack channel](https://join.slack.com/t/neuropixelsgroup/shared_invite/enQtMzExMzEyMjg1MDE1LTdmZjc1NGRmZGE2ZjgyNDU2OWNkNmZjOThlZWI5YTgyNjk3ZDU5ZmFhZjQ2ZjQzYzhmMWY5ZjdkZDI5NGNhMjQ). 
+Have a question that isn't answered here? Post an issue [here](https://github.com/cortex-lab/neuropixels/issues) and someone in the community may respond, or consider joining the [Neuropixels Slack channel](https://join.slack.com/t/neuropixelsgroup/shared_invite/enQtMzExMzEyMjg1MDE1LTg4NzJjZjIxNjA0M2YxNzBiNWRjOTc5MzMwZjgyMDk1ZmJiYzMxNTQyZGYwZmZlYjk1ODcwMTRmNWJiZGI3YjE). 
 
 Training Courses
 ----------------

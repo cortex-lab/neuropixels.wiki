@@ -10,7 +10,6 @@
    * [Looking at PSTHs aligned to some event](#looking-at-psths-aligned-to-some-event)
    * [Loading raw waveforms (or spike-triggered LFP, e.g.)](#loading-raw-waveforms-or-spike-triggered-lfp-eg)
 
-
 ***
 
 
@@ -21,6 +20,8 @@ This brief tutorial specifically covers Neuropixels Phase3A data in Matlab, and 
 The code here is also contained in the exampleScript.m file of the [spikes repository]. You will also need the [npy-matlab](https://github.com/kwikteam/npy-matlab) repository to load kilosort/phy files. 
 
 For questions, and especially if you find that any of these functions are missing dependencies, please email me - nick[dot]steinmetz[at]gmail. Thanks to Andy Peters, Mush Okun, Carl Schoonover, and Andrew Fink for contributions to the shared code that I've highlighted here! Further contributions are always welcome. 
+
+For Neuropixels analysis code in Python, this resource might be helpful: https://github.com/m-beau 
 
 ## Loading kilosort/phy data easily
 

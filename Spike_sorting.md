@@ -16,7 +16,7 @@ See [this documentation] for a user-friendly guide to spike sorting Neuropixels 
 
 ## Sorting quality metrics
 
-See [ecephys_spike_sorting](https://github.com/alleninstitute/ecephys_spike_sorting) from the Allen Institute and [sortingQuality](https://github.com/cortex-lab/sortingQuality) from the CortexLab for code to calculate some quality metrics, in python and matlab respectively. See [this paper](https://www.nature.com/articles/s41586-020-03166-8) for an example usage of quality metrics with neuropixel probes and kilosort. 
+See [ecephys_spike_sorting](https://github.com/alleninstitute/ecephys_spike_sorting) from the Allen Institute and [sortingQuality](https://github.com/cortex-lab/sortingQuality) from the CortexLab for code to calculate some quality metrics, in python and matlab respectively. See [this paper](https://www.nature.com/articles/s41586-020-03166-8) for an example usage of quality metrics with neuropixel probes and kilosort, which uses the quality metrics found [here](https://github.com/Julie-Fabre/bombcell). 
 
 
 Alternatives

@@ -74,7 +74,7 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
   [Equipment List]: Equipment_List "wikilink"
   [Probe handling/mounting]: Probe_handling/mounting "wikilink"
   [Acquisition software]: Acquisition_software "wikilink"
-  [Referencing]: Referencing "wikilink"
+  [Referencing and Grounding]: Referencing "wikilink"
   [Gain settings]: Gain_settings "wikilink"
   [Filter settings]: Filter_settings "wikilink"
   [Impedance testing]: Impedance_testing "wikilink"

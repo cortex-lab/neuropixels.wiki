@@ -42,7 +42,7 @@ Acquiring data
 --------------
 
 -   [Acquisition software]
--   [Referencing]
+-   [Referencing and Grounding]
 -   [Gain settings]
 -   [Filter settings]
 -   [Impedance testing]

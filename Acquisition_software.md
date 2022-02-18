@@ -7,7 +7,7 @@ Both of these have been thoroughly tested and are in active use in various labs.
 
 SpikeGLX
 --------
-SpikeGLX (https://github.com/billkarsh/SpikeGLX) was developed by Bill Karsh at Janelia Research Campus. Use the "SpikeGLX_NISIM.exe" version if you do not also have a national instruments acquisition board attached to the Neuropixels acquisition computer. 
+SpikeGLX (https://github.com/billkarsh/SpikeGLX) was developed by Bill Karsh at Janelia Research Campus. See [here](https://billkarsh.github.io/SpikeGLX/legacy/) for earlier versions and [here](https://billkarsh.github.io/SpikeGLX/firmware/) for firmware. 
 
 Open Ephys
 ----------

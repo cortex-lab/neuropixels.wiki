@@ -15,7 +15,7 @@ More speculatively, we infer that a sharp probe will pull/tear the brain tissue 
 
 Two protocols have been developed:
 
-1. [Using a re-purposed hard drive](https://github.com/billkarsh/SpikeGLX/blob/gh-pages/Help/NPix_sharpening.docx), from Wade Sun, Bill Karsh, and Tim Harris at Janelia Research Campus. A video walking though the protocol can be found [here](https://vimeo.com/359133527). 
+1. [Using a re-purposed hard drive](https://github.com/billkarsh/SpikeGLX/blob/gh-pages/Support/NPix_sharpening.docx), from Wade Sun, Bill Karsh, and Tim Harris at Janelia Research Campus. A video walking though the protocol can be found [here](https://vimeo.com/359133527). 
 
 2. [Using a Narishige micropipette grinder](https://docs.google.com/document/d/1BlD5PRcGTrKnSh8HY1Veuo3ih5IPUeo18qPebrpH9PI/edit), from Adam Davis and Nick Steinmetz at the University of Washington (following the approach developed by Eric Trautmann). 
 

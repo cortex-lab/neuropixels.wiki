@@ -16,17 +16,17 @@ Training Courses
 - **Upcoming: 2023 October - UCL Neuropixels Course 2023: [more information and signup](https://www.ucl.ac.uk/neuropixels/training/2023-neuropixels-course)**
 - **2022 October - [UCL Neuropixels Course 2022](https://www.ucl.ac.uk/neuropixels/training/2022-intro-neuropixels-course)**
 - **2021 October - [UCL Neuropixels Course 2021](https://www.ucl.ac.uk/neuropixels/training/2021-neuropixels-course)**
-- **2020 July - University of Strathclyde**
-- **2020 June - [Neuropixels Workshop at the Allen Institute for Brain Science](https://alleninstitute.org/what-we-do/brain-science/events-training/neuropixels-workshop-2020/)**
+- _2020 July - University of Strathclyde_
+- _2020 June - Neuropixels Workshop at the Allen Institute for Brain Science_
 - _2020 April - [UCL Neuropixels Course 2020](https://www.ucl.ac.uk/neuropixels/training/2020-neuropixels-course)_
-- _2019 July - [FENS Cajal "Interacting With Neural Circuits"](https://www.fens.org/Training/CAJAL-programme/CAJAL-courses-2019/INC-2019/)_
-- _2019 June - [Neuropixels Workshop at the Allen Institute for Brain Science](https://alleninstitute.org/what-we-do/brain-science/events-training/neuropixels-workshop/)_
+- _2019 July - FENS Cajal "Interacting With Neural Circuits"_
+- _2019 June - Neuropixels Workshop at the Allen Institute for Brain Science_
 - _2019 May - [Paris Neuro](http://parisneuro.ovh/)_
 - _2019 April - [UCL Neuropixels Course 2019](http://www.ucl.ac.uk/neuropixels/courses/2019-course)_
-- _2018 October - [FENS Cajal "Linking Neural Circuits and Behavior"](http://www.fens.org/Training/CAJAL-programme/CAJAL-courses-2018/LNCB-2018/)_
+- _2018 October - FENS Cajal "Linking Neural Circuits and Behavior"_
 - _2018 May - [Paris Neuro](http://parisneuro.ovh/)_
 - _2018 April - [UCL Neuropixels Course 2018](http://www.ucl.ac.uk/neuropixels/courses/2018-course)_
-- _2017 July - [FENS Cajal "Interacting With Neural Circuits"](http://www.fens.org/Training/CAJAL-programme/Past-Training-Courses/CAJAL-Courses-2017/Interacting-with-neural-circuits/)_
+- _2017 July - FENS Cajal "Interacting With Neural Circuits"_
 - _2017 May - [UCL Neuropixels Course 2017](http://www.ucl.ac.uk/neuropixels/courses/2017-course)_
 
 

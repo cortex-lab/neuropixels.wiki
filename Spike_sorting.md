@@ -14,10 +14,7 @@ Manual revision of automatic results
 
 See [this documentation] for a user-friendly guide to spike sorting Neuropixels data, and an [example manual curation workflow](https://github.com/Julie-Fabre/bombcell/blob/master/manualCurationPhyWorkflow.md).
 
-## Sorting quality metrics
-
-See [ecephys_spike_sorting](https://github.com/alleninstitute/ecephys_spike_sorting) from the Allen Institute,  [sortingQuality](https://github.com/cortex-lab/sortingQuality) and [bombcell](https://github.com/Julie-Fabre/bombcell) from the CortexLab for code to calculate some quality metrics, in python and matlab respectively. See [this paper](https://www.nature.com/articles/s41586-020-03166-8) for an example usage of quality metrics with neuropixel probes and kilosort. 
-
+You can automate many steps of the manual curation process with [quality metrics ](https://github.com/cortex-lab/neuropixels/wiki/Quality_metrics)
 
 Alternatives
 ------------

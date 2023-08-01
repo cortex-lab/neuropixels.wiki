@@ -13,6 +13,8 @@ Have a question that isn't answered here? Post an issue [here](https://github.co
 
 Training Courses
 ----------------
+- **Upcoming: 2023 October - UCL Neuropixels Course 2023: [more information and signup](https://www.ucl.ac.uk/neuropixels/training/2023-neuropixels-course)
+- **2022 October - [UCL Neuropixels Course 2022](https://www.ucl.ac.uk/neuropixels/training/2022-intro-neuropixels-course)**
 - **2021 October - [UCL Neuropixels Course 2021](https://www.ucl.ac.uk/neuropixels/training/2021-neuropixels-course)**
 - **2020 July - University of Strathclyde**
 - **2020 June - [Neuropixels Workshop at the Allen Institute for Brain Science](https://alleninstitute.org/what-we-do/brain-science/events-training/neuropixels-workshop-2020/)**

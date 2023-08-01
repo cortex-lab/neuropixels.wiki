@@ -39,6 +39,7 @@ Getting Started
 -   [Probe handling/mounting]
 -   [Chronic implants]
 -   [Probe sharpening] 
+-   [Probe care]
 
 Acquiring data
 --------------
@@ -58,14 +59,10 @@ Processing data
 
 -   [Recommended preprocessing]
 -   [Spike sorting]
+-   [Automated curation: quality metrics]
 -   [Other analysis methods], and tutorial for getting started with Neuropixels Phase3 data in matlab
-
-Miscellaneous
--------------
-
--   [Probe care]
--   [Approved solutions list] - which liquids/chemicals your probe can come into contact with
 -   [Identifying tracks in histology]
+
 
 Thanks to Josh Siegle, who contributed some graphics and text to this resource.
 
@@ -83,9 +80,9 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
   [Synchronization]: Synchronization "wikilink"
   [Recommended preprocessing]: Recommended_preprocessing "wikilink"
   [Spike sorting]: Spike_sorting "wikilink"
+  [Automated curation: quality metrics]: Quality_metrics "wikilink"
   [Other analysis methods]: Other_analysis_methods "wikilink"
   [Probe care]: Probe_care "wikilink"
-  [Approved solutions list]: Approved_solutions_list "wikilink"
   [Identifying tracks in histology]: Identifying_tracks_in_histology "wikilink"
   [Chronic implants]: Chronic_implants "wikilink"
   [Multiple probes on one computer]: Multiprobe_acquisition "wikilink"

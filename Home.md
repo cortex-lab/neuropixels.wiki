@@ -35,7 +35,7 @@ Getting Started
 
 -   [1.0 (aka 'Phase 3B') vs Phase3A vs 2.0] - which probe do I have? 
 -   [About Neuropixels] - probe description, terminology
--   [Equipment List] and example setup
+-   [Equipment List], example setup and aligning data tips
 -   [Probe handling/mounting]
 -   [Chronic implants]
 -   [Probe sharpening] 

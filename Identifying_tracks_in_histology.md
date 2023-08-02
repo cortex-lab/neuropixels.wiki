@@ -30,4 +30,4 @@ To align histological slices to a reference atlas, several one open source and p
 
 - [SHARP-Track](https://github.com/cortex-lab/allenCCF). See [the bioRxiv paper](https://www.biorxiv.org/content/early/2018/10/19/447995) for more details.
 - [AP_histology](https://github.com/petersaj/AP_histology), inspired by SHARP-Track.
-- [Brain globe](https://brainglobe.info/tutorials/silicon-probe-tracking.html). See [the paper](https://www.nature.com/articles/s41598-021-04676-9)
+- [Brain globe](https://brainglobe.info/tutorials/silicon-probe-tracking.html). See [the paper](https://www.nature.com/articles/s41598-021-04676-9) for more details.

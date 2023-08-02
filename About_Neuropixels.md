@@ -2,10 +2,8 @@
 
 
 ## Basic probe details
- 
-![npx1_2](https://github.com/cortex-lab/neuropixels/assets/29582008/1b372431-717d-4a38-a7d1-9f88c737c4f6)
 
-
+![npx1_2_crop](https://github.com/cortex-lab/neuropixels/assets/29582008/32d4a907-72fd-4714-b611-e6a743e23873)
 
 ### 2.0
 

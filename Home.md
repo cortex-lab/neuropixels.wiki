@@ -80,7 +80,7 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
   [Synchronization]: Synchronization "wikilink"
   [Recommended preprocessing]: Recommended_preprocessing "wikilink"
   [Spike sorting]: Spike_sorting "wikilink"
-  [Spike sorting curation]:  - Spike-sorting-curation "wikilink"
+  [Spike sorting curation]: Spike-sorting-curation "wikilink"
   [Other analysis methods]: Other_analysis_methods "wikilink"
   [Probe care]: Probe_care "wikilink"
   [Identifying tracks in histology]: Identifying_tracks_in_histology "wikilink"

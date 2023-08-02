@@ -4,7 +4,6 @@
 
 See [this documentation] for a user-friendly guide to spike sorting Neuropixels data, and an [example manual curation workflow](https://github.com/Julie-Fabre/bombcell/blob/master/manualCurationPhyWorkflow.md).
 
-You can automate many steps of the manual curation process with [quality metrics ](https://github.com/cortex-lab/neuropixels/wiki/Quality_metrics)
 
 ## Quality metrics
 

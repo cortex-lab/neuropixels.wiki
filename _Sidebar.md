@@ -2,7 +2,7 @@
 
 ### Getting Started
 
- - [1.0 (aka 'Phase 3B') vs Phase3A vs 2.0](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB) - which probe do I have
+ - [1.0 (aka 'Phase 3B') vs Phase3A vs 2.0](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)
  - [About Neuropixels](https://github.com/cortex-lab/neuropixels/wiki/About_Neuropixels) - probe description, terminology
  - [Equipment List](https://github.com/cortex-lab/neuropixels/wiki/Equipment_List), example setup and aligning data tips
  - [Probe handling/mounting](https://github.com/cortex-lab/neuropixels/wiki/Probe_handling/mounting)

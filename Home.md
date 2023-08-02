@@ -59,7 +59,7 @@ Processing data
 
 -   [Recommended preprocessing]
 -   [Spike sorting]
--   [Automated curation: quality metrics]
+-   [Spike sorting curation]
 -   [Other analysis methods], and tutorial for getting started with Neuropixels Phase3 data in matlab
 -   [Identifying tracks in histology]
 

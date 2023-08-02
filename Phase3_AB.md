@@ -1,4 +1,4 @@
-# "Phase3A" vs "1.0 (i.e. Phase 3B)" vs "2.0"
+# Probe versions: "Phase3A" vs "1.0 (i.e. Phase 3B)" vs "2.0"
 
 ## Three versions of Neuropixels
 
@@ -37,4 +37,9 @@ Fundamentally they are the same device in nearly all key features, and it should
 | Internal references | 10 internal reference sites per bank of 384 channels | 1 internal reference site per bank of 384 channels & 1 large internal reference site on the tip | 1 internal reference site per bank of 384 channels & 1 large internal reference site on the tip | 
 | Acquisition system  | Kintex FPGA | Kintex FPGA or PXI acquisition system | PXI acquisition system |
 | Offset              | offset from zero in the values read on the AP-band channels | little or no offset | little or no offset |
+| Headstage           | 3A specific (Imec provided) | 1.0 specific (Imec provided) | 2.0 specific, can host up to two probes |
+| Cable               | 3A specific (Imec provided) | 1.0/2.0 cable (Imec provided) | 1.0/2.0 cable (Imec provided) |
+| Probe weight        | ~0.3g | ~0.45g | ~0.19g |
+
+
 

@@ -1,4 +1,4 @@
-- [Home](https://github.com/cortex-lab/neuropixels/wiki/)
+### [Home](https://github.com/cortex-lab/neuropixels/wiki/)
 
 ### Getting Started
 

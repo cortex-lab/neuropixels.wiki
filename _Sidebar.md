@@ -1,3 +1,5 @@
+- [Home](https://github.com/cortex-lab/neuropixels/wiki/)
+
 ### Getting Started
 
  - [Phase3B (aka '1.0') vs Phase3A vs 2.0](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB) - which probe do I have

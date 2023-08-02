@@ -21,56 +21,12 @@ To record data from a Neuropixels 1.0 and 2.0 probes, you will need:
     -   Graphics Card: Nvidia GeForce 1060 or better 
     -   Dedicated data drive (SSD or NVMe, 500+ MB/s)
     -   PCIe 8X slot for the PXIe controller
--   Optionally, to align signals between probes and with other computers, you can add a separate device, such as an Arduino, to generate a sync signal that is inputed to the IMEC card(s) in the chassis and to any NIDAQ or similar device (see the section below). 
+-   Optionally, to align signals between probes and with other computers, you can add a separate device, such as an Arduino, to generate a sync signal that is inputed to the IMEC card(s) in the chassis and to any NIDAQ or similar device (see the [synchronization page](https://github.com/cortex-lab/neuropixels/wiki/Synchronization)). 
 
 
 here is a schematic of an example rig:
 
 <img src="https://github.com/cortex-lab/neuropixels/assets/29582008/025d55a5-e939-4a60-b1ea-55ce512a394b" width="600">
-
-## 1.0 and 2.0 probes - aligning
-
-You have two options:
-
-- configure the IMEC card(s) to output a sync signal. These sync pulses can only be generated at regular intervals (1 or 10Hz), which can sometimes make aligning tricky. 
-
-- use a separate device to generate a sync signal, that is then sent as input to the IMEC card(s) in the chassis. The bext parctice is to generate these at pseudo-random intervals, making it easy to align data. 
-
-Here is some code to implement this with an arduino: 
-
-```
-const int poissonPin = 7;
-const int minPoissonDur = 10; //ms
-const int maxPoissonDur = 200; //ms
-
-int currentPoissonState = 0;
-
-void setup() {
-  // put your setup code here, to run once:
-
-  pinMode(poissonPin, OUTPUT);
-  digitalWrite(poissonPin, LOW);
-  currentPoissonState = LOW;
-}
-
-void loop() {
-  // put your main code here, to run repeatedly:
-
-  //code for flipper
-  int poissonStateDur = random(minPoissonDur, maxPoissonDur);
-  delay(poissonStateDur);
-  if (currentPoissonState==LOW){
-    currentPoissonState=HIGH;
-  } 
-  else {
-    currentPoissonState=LOW;
-  }
-  digitalWrite(poissonPin, currentPoissonState);
-  
-}
-```
-
-More details and resources on aligning can be found [here](https://open-ephys.github.io/gui-docs/Tutorials/Data-Synchronization.html).
 
 ## Phase3A probes [[which version do I have? ](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)]
 To record data from a Neuropixels Phase3A probe, you will need:

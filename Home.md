@@ -68,7 +68,7 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
 
 
   [IMEC svn repository]: http://svn.imec.be/reposNeuropix
-  [Phase3B (aka '1.0') vs Phase3A vs 2.0]: Phase3_AB "wikilink"
+  [1.0 (aka 'Phase 3B') vs Phase3A vs 2.0]: Phase3_AB "wikilink"
   [About Neuropixels]: About_Neuropixels "wikilink"
   [Equipment List]: Equipment_List "wikilink"
   [Probe handling/mounting]: Probe_handling/mounting "wikilink"

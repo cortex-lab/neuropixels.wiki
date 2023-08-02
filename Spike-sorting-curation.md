@@ -2,7 +2,7 @@
 
 [Phy] is a gui for manually reviewing and modifying the results of the automatic algorithm. The template-gui has been developed for use with results produced by Kilosort.
 
-See [this documentation] for a user-friendly guide to spike sorting Neuropixels data, and an [example manual curation workflow](https://github.com/Julie-Fabre/bombcell/blob/master/manualCurationPhyWorkflow.md).
+See [this documentation] for a user-friendly guide to spike sorting Neuropixels data, and see an example manual curation workflow [here](https://github.com/Julie-Fabre/bombcell/blob/master/manualCurationPhyWorkflow.md).
 
 
 ## Quality metrics

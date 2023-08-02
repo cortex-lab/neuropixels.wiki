@@ -26,6 +26,6 @@
 
  - [Recommended preprocessing](https://github.com/cortex-lab/neuropixels/wiki/Recommended_preprocessing)
  - [Spike sorting](https://github.com/cortex-lab/neuropixels/wiki/Spike_sorting)
- - [Automated curation: quality metrics](https://github.com/cortex-lab/neuropixels/wiki/Quality_metrics)
+ - [Spike sorting curation](https://github.com/cortex-lab/neuropixels/wiki/Spike-sorting-curation)
  - [Other analysis methods](https://github.com/cortex-lab/neuropixels/wiki/Other_analysis_methods), and tutorial for getting started with Neuropixels Phase3 data in matlab
  - [Identifying tracks in histology](https://github.com/cortex-lab/neuropixels/wiki/Identifying_tracks_in_histology)

@@ -25,6 +25,7 @@ To record data from a Neuropixels 1.0 and 2.0 probes, you will need:
 
 
 here is a schematic of an example rig:
+
 <img src="https://github.com/cortex-lab/neuropixels/assets/29582008/025d55a5-e939-4a60-b1ea-55ce512a394b" width="600">
 
 ## 1.0 and 2.0 probes - aligning

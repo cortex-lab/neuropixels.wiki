@@ -33,7 +33,7 @@ Training Courses
 Getting Started
 ---------------
 
--   [1.0 (aka 'Phase 3B') vs Phase3A vs 2.0] - which probe do I have? 
+-   [1.0 (aka 'Phase 3B') vs Phase3A vs 2.0]
 -   [About Neuropixels] - probe description, terminology
 -   [Equipment List], example setup and aligning data tips
 -   [Probe handling/mounting]

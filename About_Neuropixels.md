@@ -7,7 +7,7 @@
 
 
 
-## 2.0
+### 2.0
 
 -   Neuropixels 2.0 probes have 384 recording channels (i.e. can record 384 signals simultaneously). They have 1280 recording sites for the single-shank version and 5120 sites for 4-shank version.
 -   Recording sites are laid out in an aligned pattern, see image above.
@@ -18,7 +18,7 @@
 -   Recorded data is digitized on the probe base with a 12-bit digitizer.
 -   AP and LFP are not split.
 
-## 1.0
+### 1.0
 
 -   Neuropixels 1.0 probes have 384 recording channels (i.e. can record 384 signals simultaneously), and 960 recording sites.
 -   Recording sites are laid out either in a checkerboard (also referred to as staggered) pattern or in an aligned pattern, see image above.
@@ -29,7 +29,7 @@
 -   Recorded data is digitized on the probe base with a 10-bit digitizer.
 -   AP and LFP are split into two bands, saved separately.
 
-## Phase3A - [which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)
+### Phase3A - [which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)
 
 -   Neuropixels Phase3A probes have 384 recording channels (i.e. can record 384 signals simultaneously), and up to 966 recording sites (depending on the option)
 -   Recording sites are laid out in a checkerboard (also referred to as staggered) pattern, see geometry note below.

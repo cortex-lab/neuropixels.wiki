@@ -1,4 +1,11 @@
-The amplifier gains may be altered programmatically, from a range of settings. This allows you to trade off dynamic range versus resolution. A low gain setting will have less voltage resolution but can handle a wider range of voltages without saturating (the same encoding bits are stretched to cover the wider range), and the reverse for high gain. The table below shows the possible gain settings and the resolution/range of each.
+
+
+The amplifier gains may be altered programmatically, from a range of settings:
+- for 2.0 probes: there is a fixed gain of 80
+- for 1.0 probes: gains can be set between 50-3000 (8 values)
+- for Phase3A probes: there are various possible gain values, depending on the probe option. 
+
+This allows you to trade off dynamic range versus resolution. A low gain setting will have less voltage resolution but can handle a wider range of voltages without saturating (the same encoding bits are stretched to cover the wider range), and the reverse for high gain. The table below shows the possible gain settings and the resolution/range of each.
 
 A typical setting is 125 or 250 for LFP band, and 500 for AP band.
 

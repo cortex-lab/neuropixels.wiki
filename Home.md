@@ -34,7 +34,7 @@ Getting Started
 ---------------
 
 -   [About Neuropixels and probe types]
--   [Configurations and selecting recording channels]
+-   [Configurations and selecting electrodes]
 -   [Equipment List], example setup and aligning data tips
 -   [Probe handling/mounting]
 -   [Chronic implants]
@@ -69,7 +69,7 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
 
   [IMEC svn repository]: http://svn.imec.be/reposNeuropix
   [About Neuropixels and probe types]: Phase3_AB "wikilink"
-  [Configurations and selecting recording channels]: Selecting-recording-channels "wikilink"
+  [Configurations and selecting electrodes]: Selecting-recording-electrodes "wikilink"
   [Equipment List]: Equipment_List "wikilink"
   [Probe handling/mounting]: Probe_handling/mounting "wikilink"
   [Acquisition software]: Acquisition_software "wikilink"

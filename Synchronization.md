@@ -3,9 +3,9 @@
 
 You have two options:
 
-- configure the IMEC card(s) to output a sync signal. These sync pulses can only be generated at regular intervals (1 or 10Hz), which can sometimes make aligning tricky. 
+- configure the IMEC card(s) to output a sync signal. These sync pulses can only be generated at regular intervals (1 or 10Hz), which can sometimes make synchronization tricky. 
 
-- use a separate device to generate a sync signal, that is then sent as input to the IMEC card(s) in the chassis. The bext parctice is to generate these at pseudo-random intervals, making it easy to align data. 
+- use a separate device to generate a sync signal, that is then sent as input to the IMEC card(s) in the chassis. The best practice is to generate these at pseudo-random intervals, making it easy to synchronize data. 
 
 Here is some code to implement this with an arduino: 
 
@@ -41,7 +41,7 @@ void loop() {
 }
 ```
 
-More details and resources on aligning can be found [here](https://open-ephys.github.io/gui-docs/Tutorials/Data-Synchronization.html).
+More details and resources on synchronization can be found [here](https://open-ephys.github.io/gui-docs/Tutorials/Data-Synchronization.html).
 
 
 ## 1.0 or Phase3A probes recorded with an FPGA-based system.

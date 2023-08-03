@@ -1,4 +1,11 @@
-The information below is for Phase3A probes ([which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)); for Phase3B they can be more conveniently configured to acquire multiple probes per computer with either the FPGA or PXIe systems (see IMEC manual). 
+## 1.0 and 2.0 probes 
+
+1.0 and 2.0 probes recorded with a PXI-based system can be recorded simultaneously easily. You can plug up to 4 probes for 1.0 probes and up to 8 probes for 2.0 probes (when plugging in two probes per headstage) in one IMEC card, and you can have up to two IMEC cards in one PXI base station. 
+
+1.0 probes recorded with an FPGA-based system can also conveniently be configured to acquire multiple probes per computer (see IMEC manual). 
+
+
+## Phase3A probes ([which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB))
 
 By default, you can only acquire data from one probe/FPGA per computer. The reason for this is that the imec-supplied FPGA firmware expects to always receive packets from IP address 10.2.0.123 and always send them as 10.2.0.1, and we can't update the IMEC firmware. We can change the computer-side DLL to instead use 10.2.1.123, and to instead listen for 10.2.1.1, but to make this work for the FPGA we need to translate those packets for it. We can do this with an [edge router lite](https://www.ubnt.com/edgemax/edgerouter-lite/). 
 
@@ -6,19 +13,19 @@ The instructions below have only been tested with SpikeGLX, and only with up to 
 
 Many thanks to Max Hunter, who came up with every part of this solution. 
 
-# Modifying DLL
+### Modifying DLL
 
 Find the file "libNeuropix_basestation_api.dll", which comes with the acquisition software (spikeGLX or open-ephys). Open this file in a text editor. It will look like garbage, but search the file for "10.2.0.1". Change this to "10.2.X.1" where X is an integer that you choose and that you'll need to know later (e.g. 1). Save the file. 
 
-# Update IP address of the ethernet port
+### Update IP address of the ethernet port
 
 In the IMEC manual you're instructed to set the IP address of the ethernet port that connects to the FPGA to 10.2.0.123. Now you should change it to 10.2.X.123 (X doesn't technically have to be the same integer you used above, but for clarity it probably should be). 
 
-# Connect to edge router
+### Connect to edge router
 
 The edge router will be doing IP address translation. So it needs to be in between your computer and the FPGA. Connect your computer to port "eth0" on the edge router, and connect the FPGA to port "eth1". 
 
-# Configuring edge router
+### Configuring edge router
 
 1) Follow included instructions for connecting to it and bringing up the configuration GUI. If your browser has problems connecting to/finding the edge router, try this [app](https://chrome.google.com/webstore/detail/ubiquiti-device-discovery/hmpigflbjeapnknladcfphgkemopofig?hl=en).
 2) Configure the edge router with the following settings. Note, rather than setting all of these things yourself, you can try instead to upload the configuration file located [here](https://github.com/cortex-lab/neuropixels/wiki/files/edgeos_ubnt_20110719.tar.gz) (to use this config file: connect to router, click System at the bottom, and find "restore config"). In the settings below where you see 10.2.X.123 or 10.2.X.1 you should replace X with an index, e.g. use 1 for the first extra probe you will record on the computer, but you can use 2 or 3 or any number

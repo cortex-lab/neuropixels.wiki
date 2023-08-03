@@ -33,8 +33,8 @@ Training Courses
 Getting Started
 ---------------
 
--   [1.0 (aka 'Phase 3B') vs Phase3A vs 2.0]
--   [About Neuropixels] - probe description, terminology
+-   [About Neuropixels and probe types]
+-   [Configurations and selecting recording channels]
 -   [Equipment List], example setup and aligning data tips
 -   [Probe handling/mounting]
 -   [Chronic implants]
@@ -68,8 +68,8 @@ Thanks to Josh Siegle, who contributed some graphics and text to this resource.
 
 
   [IMEC svn repository]: http://svn.imec.be/reposNeuropix
-  [1.0 (aka 'Phase 3B') vs Phase3A vs 2.0]: Phase3_AB "wikilink"
-  [About Neuropixels]: About_Neuropixels "wikilink"
+  [About Neuropixels and probe types]: Phase3_AB "wikilink"
+  [Configurations and selecting recording channels]: Selecting-recording-channels "wikilink"
   [Equipment List]: Equipment_List "wikilink"
   [Probe handling/mounting]: Probe_handling/mounting "wikilink"
   [Acquisition software]: Acquisition_software "wikilink"

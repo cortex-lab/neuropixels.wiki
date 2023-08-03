@@ -42,6 +42,7 @@ Fundamentally they are the same device in nearly all key features, and it should
 | Headstage           | 3A specific (Imec provided) | 1.0 specific (Imec provided) | 2.0 specific, can host up to two probes |
 | Cable               | 3A specific (Imec provided) | 1.0/2.0 cable (Imec provided) | 1.0/2.0 cable (Imec provided) |
 | Probe weight        | ~0.3g | ~0.45g | ~0.19g |
+| Headstage weight        | ~1.1g | ~0.9g | ~0.45g |
 
  ### Terminology and overview of 1.0 and 2.0 probes 
 

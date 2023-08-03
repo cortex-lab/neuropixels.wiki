@@ -3,7 +3,7 @@
 ### Getting Started
 
  - [About Neuropixels and probe types](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)
- - [Configurations and selecting recording channels](ithub.com/cortex-lab/neuropixels/wiki/Selecting-recording-channels)
+ - [Configurations and selecting recording channels](https://github.com/cortex-lab/neuropixels/wiki/Selecting-recording-channels)
  - [Equipment List](https://github.com/cortex-lab/neuropixels/wiki/Equipment_List), example setup and aligning data tips
  - [Probe handling/mounting](https://github.com/cortex-lab/neuropixels/wiki/Probe_handling)
  - [Chronic implants](https://github.com/cortex-lab/neuropixels/wiki/Chronic_implants)

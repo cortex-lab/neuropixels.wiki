@@ -4,7 +4,7 @@
 
  - [About Neuropixels and probe types](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)
  - [Configurations and selecting electrodes](https://github.com/cortex-lab/neuropixels/wiki/Selecting-recording-electrodes)
- - [Equipment List](https://github.com/cortex-lab/neuropixels/wiki/Equipment_List), example setup and aligning data tips
+ - [Equipment List](https://github.com/cortex-lab/neuropixels/wiki/Equipment_List) and example setup
  - [Probe handling/mounting](https://github.com/cortex-lab/neuropixels/wiki/Probe_handling)
  - [Chronic implants](https://github.com/cortex-lab/neuropixels/wiki/Chronic_implants)
  - [Probe sharpening](https://github.com/cortex-lab/neuropixels/wiki/Sharpening)

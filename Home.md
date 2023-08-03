@@ -35,7 +35,7 @@ Getting Started
 
 -   [About Neuropixels and probe types]
 -   [Configurations and selecting electrodes]
--   [Equipment List], example setup and aligning data tips
+-   [Equipment List] and example setup
 -   [Probe handling/mounting]
 -   [Chronic implants]
 -   [Probe sharpening] 

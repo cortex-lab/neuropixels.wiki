@@ -5,7 +5,7 @@
  - [1.0 (aka 'Phase 3B') vs Phase3A vs 2.0](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)
  - [About Neuropixels](https://github.com/cortex-lab/neuropixels/wiki/About_Neuropixels) - probe description, terminology
  - [Equipment List](https://github.com/cortex-lab/neuropixels/wiki/Equipment_List), example setup and aligning data tips
- - [Probe handling/mounting](https://github.com/cortex-lab/neuropixels/wiki/Probe_handling/mounting)
+ - [Probe handling/mounting](https://github.com/cortex-lab/neuropixels/wiki/Probe_handling)
  - [Chronic implants](https://github.com/cortex-lab/neuropixels/wiki/Chronic_implants)
  - [Probe sharpening](https://github.com/cortex-lab/neuropixels/wiki/Sharpening)
  - [Probe care](https://github.com/cortex-lab/neuropixels/wiki/Probe_care)

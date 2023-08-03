@@ -46,5 +46,7 @@ Fundamentally they are the same device in nearly all key features, and it should
 
  ### Terminology and overview of 1.0 and 2.0 probes 
 
-![npx1_2_crop](https://github.com/cortex-lab/neuropixels/assets/29582008/32d4a907-72fd-4714-b611-e6a743e23873)
+![npx1_2_crop](https://github.com/cortex-lab/neuropixels/assets/29582008/f0b6d7c9-519c-44f2-a44e-7faac016dd7d)
+
+
 

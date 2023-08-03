@@ -6,12 +6,18 @@ There are 384 distinct recording channels, and each channel can potentially rece
 
 ## Site geometry
 
-### Phase3A - [which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)
+### 2.0 probes 
+
+2.0 probes have an aligned pattern. Each shank has 1280 electrode sites. 
+
+### 1.0 probes and Phase3A - [which version do I have?](https://github.com/cortex-lab/neuropixels/wiki/Phase3_AB)
 
 [[images/siteGeom.png]]
 
 
-The sites are arranged in a checkerboard (also referred to as staggered) pattern.
+The sites are arranged in a checkerboard (also referred to as staggered) pattern. For 1.0 probes, a version also exists with aligned sites.
+
+The shank has 960 electrodes and the base 384 channels, so there are 2.5 banks of 384 electrodes in the shank.Each channel can connect to 2 or 3 electrodes.
 
 Each “row”, consisting of just two sites, has spacing 32µm (center-to-center). Alternate rows are offset by 16µm. Each “column”, of which there are four with 240 sites each, has spacing 40µm. So if the x-coordinates are across the face of the shank, and y-coordinates are up the length of the shank, then coordinates of the sites in order are as follows in µm:
 

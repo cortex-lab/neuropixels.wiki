@@ -6,7 +6,7 @@
 
 2.0 probes additionally require different headstages (that can get input from up to 2 probes) than 1.0, but use the same cables.
 
-To record data from a Neuropixels 1.0 and 2.0 probes, you will need:
+To record data from Neuropixels 1.0 and 2.0 probes, you will need:
 
 -   Headstage (IMEC-supplied, different for 1.0 and 2.0 probes)
 -   Cable (IMEC-supplied)

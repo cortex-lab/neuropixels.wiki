@@ -2,7 +2,7 @@
 
 ### Three versions of Neuropixels
 
-Three versions of the Neuropixels probes in currently in use: "Phase3A",  "1.0" (also called Phase3B), and "2.0". Phase3A are the oldest, and are not commercially available. These were the probes described in [Jun et al., Nature, 2017](https://www.nature.com/articles/nature24636/). Neuropixels 1.0 are currently on sale at [neuropixels.org](https://www.neuropixels.org/). "2.0" is the most recent version and were described in [Steinmetz et al., Science, 2021](https://www.science.org/doi/10.1126/science.abf4588). 
+Three versions of the Neuropixels probes in currently in use: "Phase3A",  "1.0" (also called Phase3B), and "2.0". Phase3A are the oldest, and are not commercially available. These were the probes described in [Jun et al., Nature, 2017](https://www.nature.com/articles/nature24636/). Neuropixels 1.0 are currently on sale at [neuropixels.org](https://www.neuropixels.org/). "2.0" is the most recent version. It is now also available at [neuropixels.org](https://www.neuropixels.org/) and were described in [Steinmetz et al., Science, 2021](https://www.science.org/doi/10.1126/science.abf4588). 
 
 #### Which version do I have? 
 

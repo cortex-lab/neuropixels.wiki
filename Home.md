@@ -1,7 +1,7 @@
 Welcome to the Neuropixels User Guide wiki
 ==========================================
 
-### Neuropixels 1.0 now publicly available! Visit [neuropixels.org](https://www.neuropixels.org/) for more. ###
+### Neuropixels 2.0 now publicly available! Visit [neuropixels.org](https://www.neuropixels.org/) for more. ###
 
 This website is intended as a practical user's guide to the use of Neuropixels electrode arrays and the analysis of data they produce.
 

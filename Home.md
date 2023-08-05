@@ -40,6 +40,7 @@ Getting Started
 -   [Chronic implants]
 -   [Probe sharpening] 
 -   [Probe care]
+-  [Planning probe trajectories](https://github.com/cortex-lab/neuropixels/wiki/Planning-probe-trajectories)
 
 Acquiring data
 --------------

@@ -9,6 +9,7 @@
  - [Chronic implants](https://github.com/cortex-lab/neuropixels/wiki/Chronic_implants)
  - [Probe sharpening](https://github.com/cortex-lab/neuropixels/wiki/Sharpening)
  - [Probe care](https://github.com/cortex-lab/neuropixels/wiki/Probe_care)
+ - [Planning probe trajectories](https://github.com/cortex-lab/neuropixels/wiki/Planning-probe-trajectories)
 
 ### Acquiring data 
 

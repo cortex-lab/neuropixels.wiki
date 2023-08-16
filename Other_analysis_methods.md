@@ -21,7 +21,7 @@ The code here is also contained in the exampleScript.m file of the [spikes repos
 
 For questions, and especially if you find that any of these functions are missing dependencies, please email me - nick[dot]steinmetz[at]gmail. Thanks to Andy Peters, Mush Okun, Carl Schoonover, and Andrew Fink for contributions to the shared code that I've highlighted here! Further contributions are always welcome. 
 
-For Neuropixels analysis code in Python, this resource might be helpful: https://github.com/m-beau 
+For Neuropixels analysis code in Python, see this resource: [NeuroPyxels](https://github.com/m-beau/NeuroPyxels). 
 
 ## Loading kilosort/phy data easily
 

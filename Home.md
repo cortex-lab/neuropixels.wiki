@@ -2,7 +2,7 @@ Welcome to the Neuropixels User Guide wiki
 ==========================================
 
 
-### **⚠️ Warning: most sections of the wiki are no longer actively maintained and contain out-of-date information! See [awesome-neuropixels](https://github.com/Julie-Fabre/awesome-neuropixels) for up-to-date links that contain relevant resources.**
+### ⚠️ Warning: most sections of the wiki are no longer actively maintained and contain out-of-date information! See [awesome_neuropixels](https://github.com/Julie-Fabre/awesome_neuropixels) for up-to-date links that contain relevant resources.
 
 
 #### Neuropixels 2.0 now publicly available! Visit [neuropixels.org](https://www.neuropixels.org/) for more. ###

@@ -16,3 +16,5 @@ From IMEC, the following solutions have been tested on and are safe to use with 
 - 1% Tergazyme
 
 **It is *not* recommended to sonicate the probe shank, this can damage it! **
+
+

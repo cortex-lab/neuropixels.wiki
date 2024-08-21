@@ -1,3 +1,5 @@
+### **Warning: It is *not* recommended to sonicate the probe shank, this can damage it!**
+
 ## General cleaning 
 
 Probe shanks should be rinsed with **deionized water** as soon after removing from brain/solution as possible, i.e. before saline solution has had a chance to dry and deposit crystals on the recording sites. The crystals will impair recording quality, though any effect of these for the next recording should be transient, as the crystals will re-dissolve. After rinsing, soaking in deionized water is optimal, this can be done overnight.
@@ -22,6 +24,6 @@ From IMEC, the following solutions have been tested on and are safe to use with 
 - 100 mM MES (2-ethanesulfonic acid) in 150 mM NaCl, DI water, pH adjusted w/ NaOH and HCl
 - 1% Tergazyme
 
-**It is *not* recommended to sonicate the probe shank, this can damage it! **
+
 
 

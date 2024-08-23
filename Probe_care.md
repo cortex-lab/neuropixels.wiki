@@ -1,4 +1,4 @@
-### **Warning: It is *not* recommended to sonicate the probe shank, this can damage it!**
+### **Warning: It is *not* recommended to sonicate the probe shank, this can damage it! Similarly, don't blow dry the probe .e.g with compressed air**
 
 ## General cleaning 
 It's best to use fresh solutions since dust particles on the liquid surface may irreversible attach to the shank surface when immersed or rinsed with these solutions.
